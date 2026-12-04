@@ -3,7 +3,7 @@
 PYTHON       ?= python3
 SHELLCHECK   ?= shellcheck
 ACTIONLINT   ?= actionlint
-MARKDOWNLINT ?= markdownlint-cli2
+RUMDL        ?= rumdl
 
 SHELL_SCRIPTS := $(wildcard scripts/*.sh)
 
@@ -24,8 +24,8 @@ lint-shell:  ## shellcheck on the scripts
 lint-actions:  ## actionlint on the workflows
 	$(ACTIONLINT)
 
-lint-markdown:  ## markdownlint (.markdownlint.yaml)
-	$(MARKDOWNLINT) "**/*.md" "#LICENSE.md" "#work" "#.mise" "#node_modules" "#common/digest"
+lint-markdown:  ## rumdl (.rumdl.toml)
+	$(RUMDL) check .
 
 rules:  ## structure and content checks of the rule files (scripts/check_rules.py)
 	$(PYTHON) scripts/check_rules.py

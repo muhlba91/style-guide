@@ -1,0 +1,11 @@
+# Markdown rules (`make lint`).
+[global]
+# MD013: prose and tables are not wrapped. MD057: relative links such as `../../issues` are valid on GitHub.
+disable = ["MD013", "MD057"]
+exclude = ["LICENSE.md", "work", ".mise", "common/digest"]
+
+[MD024]
+siblings-only = true # rule files repeat the labels Rule, Why, Good, Bad, Source and Check
+
+[MD033]
+allowed-elements = ["br", "details", "summary"]

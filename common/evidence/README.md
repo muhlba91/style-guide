@@ -52,7 +52,7 @@ First test of `style-write` and `style-review`, 2026-11, with fresh agents of tw
 
 ## Mechanical Versus Judgment
 
-`Check: tool:<name>` appears only where a configured tool in the owner's repos enforces the rule. `scripts/check_rules.py` keeps the allowed names in `ALLOWED_TOOLS`. Where a tool only helps (renovate for pins, mise for versions), the Check says `judgment` and names the tool. shellcheck runs in 10 or more repos. markdownlint is configured in 5 repos, 3 of them evidence-eligible. A config that exists only in AI-built teaching material (strict `ruff.toml`) is not claimed as the owner's standard.
+`Check: tool:<name>` appears only where a configured tool in the owner's repos enforces the rule. `scripts/check_rules.py` keeps the allowed names in `ALLOWED_TOOLS`. Where a tool only helps (renovate for pins, mise for versions), the Check says `judgment` and names the tool. shellcheck runs in 10 or more repos. markdownlint was configured in 5 repos, 3 of them evidence-eligible; rumdl replaced it on 2026-12-04 (stated). A config that exists only in AI-built teaching material (strict `ruff.toml`) is not claimed as the owner's standard.
 
 ## Excluded and Limits
 

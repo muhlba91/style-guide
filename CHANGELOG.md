@@ -2,6 +2,10 @@
 
 One line per change to the rules: date, rule ID, what changed. Written by `style-update`. Retired IDs are in `common/retired.txt`.
 
+## 2026-12-04
+
+- PRIN-42, PRIN-50, DOC-02, DOC-04, DOC-08: rumdl replaces markdownlint (stated); the gate is `rumdl check`, the config `.rumdl.toml` with MD057 disabled. `ALLOWED_TOOLS` names rumdl; the new-repository checklist, the mise note and the guide repo (mise without Node, `.rumdl.toml`, `lint-markdown`) follow.
+
 ## 2026-11-23
 
 - PRIN-42: lint with the linters that make sense for the repo; a file type alone does not justify one.

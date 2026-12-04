@@ -14,7 +14,7 @@ Deltas for documentation text. Evidence: 20 READMEs, docs commits, onyx-client, 
 - Rule: Write headings in Title Case without trailing punctuation, one H1, no skipped levels; number only the steps of an ordered how-to.
 - Good: `## Continuous Integration and Automations`
 - Source: headings of the Tier 1 READMEs from 2023 on use Title Case without trailing punctuation; sentence-case headings occur only in AI-assisted docs from 2026.
-- Check: judgment (markdownlint `MD001` and `MD025` cover levels; markdownlint is configured in 5 repos, 3 of them evidence-eligible)
+- Check: judgment (rumdl `MD001` and `MD025` cover levels)
 
 ## DOC-03 · must · common · observed
 
@@ -30,7 +30,7 @@ Deltas for documentation text. Evidence: 20 READMEs, docs commits, onyx-client, 
 - Good: a fence opened with `bash` for `mise install` and `txt` for its output.
 - Bad: a fence with no language, or `shell`.
 - Source: all READMEs; adguard uses `shell`, treated as drift.
-- Check: judgment (markdownlint `MD040` helps where configured, in 5 repos)
+- Check: judgment (rumdl `MD040` helps where configured)
 
 ## DOC-05 · must · common · observed
 
@@ -55,7 +55,7 @@ Deltas for documentation text. Evidence: 20 READMEs, docs commits, onyx-client, 
 - Good: `> [!WARNING]` then `> Deleting the volume loses all data.` then `> Back it up first.`
 - Bad: a line ending in two trailing spaces for a hard break.
 - Source: stated 2026-11-18, no trailing spaces in alerts.
-- Check: judgment (markdownlint `MD009` helps where configured)
+- Check: judgment (rumdl `MD009` helps where configured)
 
 ## DOC-09 · lean · common · observed
 
