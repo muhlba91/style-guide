@@ -33,6 +33,9 @@ Full rules, evidence and examples: `common/writing/prose.md`.
 - DOC-18 must: Put everything the reader is meant to copy (commands to run, prompts, instructions to paste into a config, snippets) in a fenced code block with a language tag (`bash`, `text`, `yaml`), written so it works as pasted; a command or file only named in running text stays inline code, as in README-05's Development opener.
   Good: "Add this to `~/.claude/CLAUDE.md`:" followed by a fenced `text` block with the instruction.
   Bad: an instruction to paste written inside a sentence in quotes.
+- DOC-24 prefer: State each fact once per document and refer to it elsewhere, except copyable command blocks (RB-01, DOC-18) and README-05's Development opener.
+- DOC-26 prefer: Order issues and findings by impact, highest first.
+- DOC-27 lean: Expand an unfamiliar acronym once when readers outside the team will see it.
 
 Avoid (AI-Era Artifacts):
 

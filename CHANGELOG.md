@@ -2,6 +2,20 @@
 
 One line per change to the rules: date, rule ID, what changed. Written by `style-update`. Retired IDs are in `common/retired.txt`.
 
+## 2026-12-13
+
+All stated.
+
+- PRIN-08: name the literal mechanism or number, no metaphor or dramatic label.
+- PRIN-12: status symbols are emoji too, task boxes are not; only chat app messages may rarely carry a smiley or shrug.
+- PRIN-51 to PRIN-57 (new): no closing summary; plain wording; caveats and parentheses; no drafting history in shared documents; backticks for code literals only; planned is not done; who and when for actions.
+- DOC-24, DOC-26, DOC-27 (new): each fact once, order by impact, expand unfamiliar acronyms.
+- CHAT-01 to CHAT-03 (new family, `common/writing/chat.md`): lowercase, no bold or italics, numbered asks.
+- RB-07: scoped to runbooks and docs.
+- COMMIT-20: no commit without a type; `no_type` removed from the template and the guide repo; `default_install_hook_types` installs the commit-msg hook.
+- Out of scope: JavaScript, Jinja2 templates, systemd units.
+- Digests: PRIN-52, 53, 55 and 57 join `core.md` (budget 2600); DOC-26 and DOC-27 join the PR and issue digest; chat has its own lookup row.
+
 ## 2026-12-04
 
 - PRIN-42, PRIN-50, DOC-02, DOC-04, DOC-08: rumdl replaces markdownlint (stated); the gate is `rumdl check`, the config `.rumdl.toml` with MD057 disabled. `ALLOWED_TOOLS` names rumdl; the new-repository checklist, the mise note and the guide repo (mise without Node, `.rumdl.toml`, `lint-markdown`) follow.

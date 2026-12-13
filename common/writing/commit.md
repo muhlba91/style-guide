@@ -126,11 +126,11 @@ Evidence: 5216 owner commits in 40 repos (2021: 91, 2022: 38, 2023: 881, 2024: 1
 - Source: GitHub Releases are all bot-generated from subjects; `Release-As` in container repos 2022-2026. Keep emoji out of anything that reaches a changelog (PRIN-12).
 - Check: judgment
 
-## COMMIT-20 · prefer · common · observed
+## COMMIT-20 · prefer · common · stated
 
-- Rule: Provide a `.conform.yaml` with the policy `commit` and wire it as a commit-msg pre-commit hook.
-- Good: imperative, `case: lower`, `invalidLastCharacters: .`, `body.required: false`, `dco: false`, `gpg.required: false`, spellcheck US, `descriptionLength: 100`, types refactor, perf, chore, test, docs, no_type, scopes ci, deps, release.
-- Source: 37 configs; conform accepts `feat` and `fix` without listing them (shared-library and cluster applications list neither, and 25 of their last 600 commits are `feat`); 26 are identical apart from header length, 11 differ in scopes (`update`) or order. A template file would fit better.
+- Rule: Provide a `.conform.yaml` with the policy `commit` that allows no commit without a type, and wire it as a commit-msg pre-commit hook, listed with `pre-commit` in `default_install_hook_types` so that `pre-commit install` installs it.
+- Good: imperative, `case: lower`, `invalidLastCharacters: .`, `body.required: false`, `dco: false`, `gpg.required: false`, spellcheck US, `descriptionLength: 100`, types refactor, perf, chore, test, docs, scopes ci, deps, release.
+- Source: stated 2026-12-13, no untyped commits and installed commit-msg hook. Evidence: 37 configs; conform accepts `feat` and `fix` without listing them (shared-library and cluster applications list neither, and 25 of their last 600 commits are `feat`); 26 are identical apart from header length, 11 differ in scopes (`update`) or order. A template file would fit better.
 - Check: tool:conform
 
 ## Avoid (AI-Era Artifacts)

@@ -35,7 +35,7 @@ Full rules, evidence and examples: `common/writing/commit.md`.
   Bad: a trailing `Co-Authored-By:` line naming an agent, or `Signed-off-by:`.
 - COMMIT-18 lean: Keep AI-written subjects to the owner's average length by dropping the qualifier.
 - COMMIT-19 prefer: Let release-please create release commits and notes; pin a manual release with `chore: release X.Y.Z` (no scope; release-please's own commits are `chore(release): release X.Y.Z`) and a `Release-As: X.Y.Z` footer; write no release prose by hand.
-- COMMIT-20 prefer: Provide a `.conform.yaml` with the policy `commit` and wire it as a commit-msg pre-commit hook. [tool:conform]
+- COMMIT-20 prefer: Provide a `.conform.yaml` with the policy `commit` that allows no commit without a type, and wire it as a commit-msg pre-commit hook, listed with `pre-commit` in `default_install_hook_types` so that `pre-commit install` installs it. [tool:conform]
 
 Avoid (AI-Era Artifacts):
 

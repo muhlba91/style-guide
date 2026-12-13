@@ -22,7 +22,6 @@ policies:
           - chore
           - test
           - docs
-          - no_type
         scopes:
           - release
           - deps

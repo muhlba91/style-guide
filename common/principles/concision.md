@@ -58,3 +58,35 @@
 - Bad: add a new section that explains the change history.
 - Source: shared-library README rewrite and mise sweep (2026); onyx and vault README growth in AI-era commits is accepted but not the owner's habit. Weight 0.5.
 - Check: judgment
+
+## PRIN-51 · must · common · stated
+
+- Rule: End at the last substantive point; add no closing summary, conclusion or takeaway.
+- Good: a how-to that ends after its last step.
+- Bad: a `Conclusion` section that repeats the steps.
+- Source: stated 2026-12-13, closing summaries.
+- Check: judgment
+
+## PRIN-54 · must · common · stated
+
+- Rule: Keep drafting history, process notes and local temporary paths out of shared documents; changelogs, migration sections and decision logs may keep history and rejected options.
+- Good: `The job runs nightly.`
+- Bad: `Rewritten after the review; notes are in tmp/draft.md.`
+- Source: stated 2026-12-13, shared documents.
+- Check: judgment
+
+## PRIN-56 · must · common · stated
+
+- Rule: Never present planned work as done; mark an unfinished document as a draft.
+- Good: `Backups are planned.`
+- Bad: `Backups run nightly.` before the job exists.
+- Source: stated 2026-12-13, planned work.
+- Check: judgment
+
+## PRIN-57 · prefer · common · stated
+
+- Rule: Where a text asks for or promises an action, say who does it and when it is due, if known.
+- Good: `The owner updates the README by 2027-01-15.`
+- Bad: `The README should be updated soon.`
+- Source: stated 2026-12-13, actions.
+- Check: judgment

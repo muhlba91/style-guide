@@ -1,6 +1,6 @@
 ---
 name: style-write
-description: Write or edit code, configuration, documentation, commit messages, PR and issue text or emails in the owner's personal style. Use whenever output should match the owner's voice and conventions.
+description: Write or edit code, configuration, documentation, commit messages, PR and issue text, emails or chat messages in the owner's personal style. Use whenever output should match the owner's voice and conventions.
 ---
 
 # Write in the Owner's Style
@@ -9,13 +9,13 @@ Guide root: the nearest parent of this folder (resolve it with `realpath`) that 
 
 ## Steps
 
-1. List the artifact types in the task: code, configuration, README or docs, agent file, runbook, commit, PR or issue, email.
+1. List the artifact types in the task: code, configuration, README or docs, agent file, runbook, commit, PR or issue, email, chat.
 2. Follow the precedence in `AGENTS.md`.
 3. Read `common/digest/core.md`, then the digests that `common/digest/README.md` lists for each artifact.
 4. Look at the target repository for what the guide leaves open. Copy no pattern that a rule forbids.
 5. Write. Keep text crisp, precise and grounded. Add no comment the code already makes clear.
 6. Run the repository's linters and formatters and fix findings.
-7. Self-check against the `must` rules of the digests read: no filler, repetition, decoration, em dashes, emoji, exaggeration or attribution lines.
+7. Self-check against the `must` rules of the digests read: no filler, repetition, decoration, em dashes, emoji (PRIN-12 allows some in chat), exaggeration or attribution lines.
 
 ## Boundaries
 

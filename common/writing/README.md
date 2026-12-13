@@ -4,12 +4,13 @@ Rules for text, as opposed to code. General principles (concision, tone, no em d
 
 | File | IDs | Topic |
 | --- | --- | --- |
-| [`prose.md`](prose.md) | DOC-01 to 06, DOC-08 to 11, DOC-13 to 18 | Markdown mechanics, wording, agent files |
+| [`prose.md`](prose.md) | DOC-01 to 06, DOC-08 to 11, DOC-13 to 18, DOC-24, DOC-26 to 27 | Markdown mechanics, wording, agent files |
 | [`repo-readme.md`](repo-readme.md) | README-01 to 11 | repository README structure and config documentation |
 | [`runbook.md`](runbook.md) | RB-01 to 07 | runbooks and how-tos |
 | [`commit.md`](commit.md) | COMMIT-01 to 02, COMMIT-04 to 06, COMMIT-08 to 15, COMMIT-17 to 20 | commit messages |
 | [`pr-issue.md`](pr-issue.md) | PR-01 to 16, PR-18 | pull requests, issues, replies |
 | [`email.md`](email.md) | MAIL-01 to 06 | email, abstract and `lean` only |
+| [`chat.md`](chat.md) | CHAT-01 to 03 | direct and group chat messages |
 
 The README rules are in `repo-readme.md` because `readme.md` and `README.md` collide on case-insensitive file systems.
 

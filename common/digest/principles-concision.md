@@ -19,3 +19,13 @@ Full rules, evidence and examples: `common/principles/concision.md`.
   Bad: `This section describes the installation.` under `## Installation`.
 - PRIN-06 prefer: Delete stale text in the same change that makes it stale (caveats, tool and version lists that duplicate `mise.toml`, commented-out code), except the tool names in the README Development opener (README-05).
 - PRIN-07 prefer: Add a document section only when a reader needs it; do not let a README or doc grow per change.
+- PRIN-51 must: End at the last substantive point; add no closing summary, conclusion or takeaway.
+  Good: a how-to that ends after its last step.
+  Bad: a `Conclusion` section that repeats the steps.
+- PRIN-54 must: Keep drafting history, process notes and local temporary paths out of shared documents; changelogs, migration sections and decision logs may keep history and rejected options.
+  Good: `The job runs nightly.`
+  Bad: `Rewritten after the review; notes are in tmp/draft.md.`
+- PRIN-56 must: Never present planned work as done; mark an unfinished document as a draft.
+  Good: `Backups are planned.`
+  Bad: `Backups run nightly.` before the job exists.
+- PRIN-57 prefer: Where a text asks for or promises an action, say who does it and when it is due, if known.

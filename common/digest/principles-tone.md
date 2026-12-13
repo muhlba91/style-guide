@@ -4,9 +4,9 @@
 
 Full rules, evidence and examples: `common/principles/tone.md`.
 
-- PRIN-08 must: Keep the tone grounded; no exaggeration, hype or superlatives; a plain factual statement or feature list is not hype.
-  Good: `This should fix the timeout.`
-  Bad: `This completely eliminates all timeout problems!`
+- PRIN-08 must: Keep the tone grounded; no exaggeration, hype or superlatives; name the literal mechanism or number instead of a metaphor or dramatic label; a plain factual statement or feature list is not hype.
+  Good: `This should fix the timeout.`; `The pod exceeds its 512 Mi limit.`
+  Bad: `This completely eliminates all timeout problems!`; `The cluster is bleeding memory.`
 - PRIN-09 must: Write in English by default, for code, comments, docs, commits and issues.
   Good: `// retry once if the socket is closed` and a commit `fix: handle empty response`.
   Bad: a German comment or commit subject in a public repo.
@@ -16,9 +16,12 @@ Full rules, evidence and examples: `common/principles/tone.md`.
 - PRIN-11 must: Do not use em dashes; use a colon, comma, semicolon or parentheses; use `->` only in commands.
   Good: `v6-only features are unavailable; their calls fail.`
   Bad: the same sentence with an em dash between the clauses.
-- PRIN-12 must: Do not use emoji in code, comments, docs, headings, commit subjects, PR titles, replies or script output; generated content such as an all-contributors table is exempt.
+- PRIN-12 must: Do not use emoji in code, comments, docs, headings, commit subjects, PR titles, PR and issue replies or script output, status symbols such as check marks, crosses, warning signs and colored circles included; Markdown task boxes `- [x]` are not symbols; only chat app messages, not email, PR or issue text, may rarely carry a smiley or shrug; generated content such as an all-contributors table is exempt.
   Good: `done: 3 created, 1 skipped`.
   Bad: a check-mark symbol prefix on status lines.
 - PRIN-13 must: Do not decorate: no banners, box-drawing lines, ASCII art frames or all-caps emphasis in output, comments or docs.
   Good: `### docker ###` as a plain section label in provisioning scripts.
   Bad: a framed multi-line header made of drawing characters.
+- PRIN-52 prefer: Use plain verbs and direct sentences: no trailing "-ing" clause that claims an effect ("..., ensuring X"), "serves as", "not just X but Y", nominalized verb behind an empty verb such as "perform a validation", or words such as comprehensive, crucial, delve, leverage, pivotal, robust, showcase, spearhead or utilize.
+- PRIN-53 prefer: Give a caveat its own sentence; use no nested parentheses and at most one parenthetical per sentence.
+- PRIN-55 prefer: Use backticks only for code literals such as commands, paths, flags, identifiers and values as written in code or config, not for numbers in prose, acronyms, issue IDs or status names; fix versions in replies keep them (PR-14).

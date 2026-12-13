@@ -22,8 +22,8 @@ Cross-language rules. A rule that holds in several languages lives here once. La
 
 | File | IDs | Topic |
 | --- | --- | --- |
-| [`concision.md`](concision.md) | PRIN-01 to 07 | short, precise, no filler |
-| [`tone.md`](tone.md) | PRIN-08 to 13 | grounded, English, no dashes or emoji |
+| [`concision.md`](concision.md) | PRIN-01 to 07, PRIN-51, PRIN-54, PRIN-56 to 57 | short, precise, no filler |
+| [`tone.md`](tone.md) | PRIN-08 to 13, PRIN-52 to 53, PRIN-55 | grounded, English, no dashes or emoji |
 | [`comments.md`](comments.md) | PRIN-14 to 19 | when and how to comment |
 | [`naming.md`](naming.md) | PRIN-20 to 23 | names and constants |
 | [`structure.md`](structure.md) | PRIN-24 to 28 | entry points, config, secrets, flow |

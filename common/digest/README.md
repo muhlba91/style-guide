@@ -22,6 +22,7 @@ Read `core.md` for every task, then the digests for the artifacts. A rule's Why 
 | Commit | `writing-commit.md` |
 | PR, issue | `writing-pr-issue.md` |
 | Email | `writing-email.md` |
+| Chat message | `writing-chat.md` |
 | Agent files, AGENTS.md, CHANGELOG, llms.txt | `writing-prose.md` |
 | Test code (add the language digest) | `principles-tests.md` |
 | New repo, CI, tooling setup (with the new-repository file checklist) | `repo-setup.md` |

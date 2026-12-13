@@ -48,7 +48,7 @@ Evidence: IaC READMEs (human, 2023 origin), adguard and onyx-client how-to secti
 
 ## RB-07 · prefer · common · stated
 
-- Rule: Mark numbered-list items `1.`; use a numbered list only for ordered procedures, one action per item, and `-` bullets otherwise.
+- Rule: In runbooks and docs, mark numbered-list items `1.`; use a numbered list only for ordered procedures, one action per item, and `-` bullets otherwise.
 - Why: the owner's old lists used `1)`, AI-era files use `1.`, the Markdown standard. A separate `BOOTSTRAP.md` linked from the README exists in 2 repos from one day, so it stays optional.
-- Source: stated 2026-11-18, list marker. Observed details: ordered-only use, one action per item. Evidence: onyx-client testing (2021-2023), BOOTSTRAP.md and restore.md (2026, AI).
+- Source: stated 2026-11-18, list marker; 2026-12-13, scope. Observed details: ordered-only use, one action per item. Evidence: onyx-client testing (2021-2023), BOOTSTRAP.md and restore.md (2026, AI).
 - Check: judgment

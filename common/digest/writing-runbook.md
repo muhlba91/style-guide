@@ -17,4 +17,4 @@ Full rules, evidence and examples: `common/writing/runbook.md`.
   Bad: `## Pulumi`
 - RB-05 prefer: In a multi-step block put a short lowercase comment above each command saying what it does; mark an alternative with `# or`.
 - RB-06 prefer: Put a hard prerequisite directly after the command it blocks, as a bold `**Attention**:` line or an alert.
-- RB-07 prefer: Mark numbered-list items `1.`; use a numbered list only for ordered procedures, one action per item, and `-` bullets otherwise.
+- RB-07 prefer: In runbooks and docs, mark numbered-list items `1.`; use a numbered list only for ordered procedures, one action per item, and `-` bullets otherwise.

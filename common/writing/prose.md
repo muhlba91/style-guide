@@ -1,6 +1,6 @@
 # Prose and Markdown
 
-Deltas for documentation text. Evidence: 20 READMEs, docs commits, onyx-client, adguard, vault, applications; 2021-2026. Concision, tone, dashes and emoji: see PRIN-01 to PRIN-13.
+Deltas for documentation text. Evidence: 20 READMEs, docs commits, onyx-client, adguard, vault, applications; 2021-2026. Concision, tone, dashes and emoji: see PRIN-01 to PRIN-13 and PRIN-51 to PRIN-57.
 
 ## DOC-01 · prefer · common · observed
 
@@ -121,6 +121,30 @@ Deltas for documentation text. Evidence: 20 READMEs, docs commits, onyx-client, 
 - Good: "Add this to `~/.claude/CLAUDE.md`:" followed by a fenced `text` block with the instruction.
 - Bad: an instruction to paste written inside a sentence in quotes.
 - Source: stated 2026-11-19, copy-pasteable text. Evidence: runbook commands are already copy-pasteable (RB-01).
+- Check: judgment
+
+## DOC-24 · prefer · common · stated
+
+- Rule: State each fact once per document and refer to it elsewhere, except copyable command blocks (RB-01, DOC-18) and README-05's Development opener.
+- Good: `Ports: see Configuration.`
+- Bad: the port list repeated in three sections.
+- Source: stated 2026-12-13, single source.
+- Check: judgment
+
+## DOC-26 · prefer · common · stated
+
+- Rule: Order issues and findings by impact, highest first.
+- Good: data loss listed before a typo.
+- Bad: findings listed in the order they were noticed.
+- Source: stated 2026-12-13, ordering.
+- Check: judgment
+
+## DOC-27 · lean · common · stated
+
+- Rule: Expand an unfamiliar acronym once when readers outside the team will see it.
+- Good: `recovery point objective (RPO)` on first use.
+- Bad: `RPO` alone in a public README.
+- Source: stated 2026-12-13, acronyms.
 - Check: judgment
 
 ## Avoid (AI-Era Artifacts)

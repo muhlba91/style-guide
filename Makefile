@@ -14,7 +14,7 @@ help:  ## list the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  make %-16s %s\n", $$1, $$2}'
 
 check: lint rules digest-check test  ## everything a finished change must pass
-	@echo "ALL CHECKS PASSED"
+	@echo "all checks passed"
 
 lint: lint-shell lint-markdown lint-actions  ## all linters, read-only
 

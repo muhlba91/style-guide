@@ -31,3 +31,5 @@ Full rules, evidence and examples: `common/writing/pr-issue.md`.
 - PR-18 must: Add no attribution to PR text: no "Generated with" line and no AI trailer, whatever the tool's default adds (COMMIT-17).
   Good: body `fix #12` and nothing after it.
   Bad: a body ending in a "Generated with ..." line or a `Co-Authored-By:` AI trailer.
+- DOC-26 prefer: Order issues and findings by impact, highest first.
+- DOC-27 lean: Expand an unfamiliar acronym once when readers outside the team will see it.

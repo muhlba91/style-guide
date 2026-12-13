@@ -1,6 +1,6 @@
 ---
 name: style-review
-description: Review a diff, file, commit message, PR text or document against the owner's personal style and report findings with rule IDs. Use when asked to check, audit or review work for the owner's style.
+description: Review a diff, file, commit message, PR text, chat message or document against the owner's personal style and report findings with rule IDs. Use when asked to check, audit or review work for the owner's style.
 ---
 
 # Review Against the Owner's Style
@@ -9,7 +9,7 @@ Guide root: the nearest parent of this folder (resolve it with `realpath`) that 
 
 ## Steps
 
-1. Determine the scope: a diff, files, commit messages, PR text. Read the target repository's own rules first (`AGENTS.md`, `CLAUDE.md`, linter configs at its root). Follow the precedence in `AGENTS.md`. Judge an excerpt only for what it contains.
+1. Determine the scope: a diff, files, commit messages, PR text, chat messages. Read the target repository's own rules first (`AGENTS.md`, `CLAUDE.md`, linter configs at its root). Follow the precedence in `AGENTS.md`. Judge an excerpt only for what it contains.
 2. Read `common/digest/core.md`, then the digests that `common/digest/README.md` lists for the artifacts.
 3. Run the repository's linters in check mode only: no fixers, no file changes. Skip a linter the repository does not configure. Do not report what a tool already reports.
 4. Check the artifacts against the rules. Cite the rule ID for every finding. Judge only what the scope contains. Before reporting a finding you are unsure about, read the full rule: its Why and Source may explain an exception.

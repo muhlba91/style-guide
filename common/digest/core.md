@@ -25,6 +25,15 @@ Read for every task: the `must` rules of the principles (except repo setup, see 
 - PRIN-05 must: Do not include text that adds no information: restating a heading, the code, the diff or the previous sentence; API docs of exported or public functions are excepted (GO-18, PY-13).
   Good: a command block without a paragraph that repeats the command in words.
   Bad: `This section describes the installation.` under `## Installation`.
+- PRIN-51 must: End at the last substantive point; add no closing summary, conclusion or takeaway.
+  Good: a how-to that ends after its last step.
+  Bad: a `Conclusion` section that repeats the steps.
+- PRIN-54 must: Keep drafting history, process notes and local temporary paths out of shared documents; changelogs, migration sections and decision logs may keep history and rejected options.
+  Good: `The job runs nightly.`
+  Bad: `Rewritten after the review; notes are in tmp/draft.md.`
+- PRIN-56 must: Never present planned work as done; mark an unfinished document as a draft.
+  Good: `Backups are planned.`
+  Bad: `Backups run nightly.` before the job exists.
 - PRIN-32 must: Write log messages lowercase without a trailing period, in every language; free-text error messages follow the same form, while error codes, machine-readable identifiers, acronyms and code-like tokens keep their original case, also at the start.
   Good: `failed to create the client: %w`; `error creating project: <name>` (failing operation, then the offending value); the code `ONYX_ACTION_ERROR` stays uppercase.
   Bad: `Error!`; `Failed to create the client.`
@@ -34,9 +43,9 @@ Read for every task: the `must` rules of the principles (except repo setup, see 
 - PRIN-26 must: Never commit a secret in clear; deliver secrets through a secret store, an external secret object or an out-of-band file. [tool:gitleaks]
   Good: `kind: ExternalSecret` that references `remoteRef.key: app/db-password`.
   Bad: `password: hunter2` in a values file.
-- PRIN-08 must: Keep the tone grounded; no exaggeration, hype or superlatives; a plain factual statement or feature list is not hype.
-  Good: `This should fix the timeout.`
-  Bad: `This completely eliminates all timeout problems!`
+- PRIN-08 must: Keep the tone grounded; no exaggeration, hype or superlatives; name the literal mechanism or number instead of a metaphor or dramatic label; a plain factual statement or feature list is not hype.
+  Good: `This should fix the timeout.`; `The pod exceeds its 512 Mi limit.`
+  Bad: `This completely eliminates all timeout problems!`; `The cluster is bleeding memory.`
 - PRIN-09 must: Write in English by default, for code, comments, docs, commits and issues.
   Good: `// retry once if the socket is closed` and a commit `fix: handle empty response`.
   Bad: a German comment or commit subject in a public repo.
@@ -46,7 +55,7 @@ Read for every task: the `must` rules of the principles (except repo setup, see 
 - PRIN-11 must: Do not use em dashes; use a colon, comma, semicolon or parentheses; use `->` only in commands.
   Good: `v6-only features are unavailable; their calls fail.`
   Bad: the same sentence with an em dash between the clauses.
-- PRIN-12 must: Do not use emoji in code, comments, docs, headings, commit subjects, PR titles, replies or script output; generated content such as an all-contributors table is exempt.
+- PRIN-12 must: Do not use emoji in code, comments, docs, headings, commit subjects, PR titles, PR and issue replies or script output, status symbols such as check marks, crosses, warning signs and colored circles included; Markdown task boxes `- [x]` are not symbols; only chat app messages, not email, PR or issue text, may rarely carry a smiley or shrug; generated content such as an all-contributors table is exempt.
   Good: `done: 3 created, 1 skipped`.
   Bad: a check-mark symbol prefix on status lines.
 - PRIN-13 must: Do not decorate: no banners, box-drawing lines, ASCII art frames or all-caps emphasis in output, comments or docs.
@@ -75,6 +84,10 @@ Read for every task: the `must` rules of the principles (except repo setup, see 
   Bad: the same paragraph broken at 80 columns.
 - DOC-11 prefer: Use American spelling.
 - PRIN-16 prefer: Start inline comments lowercase and end them without a period; Go doc comments are the exception (GO-17).
+- PRIN-52 prefer: Use plain verbs and direct sentences: no trailing "-ing" clause that claims an effect ("..., ensuring X"), "serves as", "not just X but Y", nominalized verb behind an empty verb such as "perform a validation", or words such as comprehensive, crucial, delve, leverage, pivotal, robust, showcase, spearhead or utilize.
+- PRIN-53 prefer: Give a caveat its own sentence; use no nested parentheses and at most one parenthetical per sentence.
+- PRIN-55 prefer: Use backticks only for code literals such as commands, paths, flags, identifiers and values as written in code or config, not for numbers in prose, acronyms, issue IDs or status names; fix versions in replies keep them (PR-14).
+- PRIN-57 prefer: Where a text asks for or promises an action, say who does it and when it is due, if known.
 
 Avoid (AI-Era Artifacts):
 

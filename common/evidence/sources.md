@@ -17,10 +17,11 @@ Which repos and eras back which rule families. Paraphrased; repo names appear wh
 | CI, RENOV, MISE | applications, github-infrastructure, vault, HA, container repos, renovate-config | 2023-2026 | mise migration 2026-10-25: 21 of 29 commits trailered (0.75), the rest 0.5 |
 | NIX | homelab-router-infrastructure, dev-infrastructure | 2026 | 22 of 25 router commits untrailered, weight 0.5; no written rules in the repos |
 | TYPST | a Typst document repo | 2026 | one repo |
-| DOC, README, RB | 20 READMEs, docs commits, working notes (Tier 1.5) | 2021-2026 | untrailered 2026 text weight 0.5 |
+| DOC, README, RB | 20 READMEs, docs commits, working notes (Tier 1.5) | 2021-2026 | untrailered 2026 text weight 0.5; DOC-24, 26, 27 stated only |
 | COMMIT | 5216 commits in 40 repos; 37 conform configs | 2021-2026 | all years |
 | PR | the owner's PRs, issues and issue comments in onyx, adguard, proxmox provider, third-party repos | 2021-2026 | no review comments exist |
 | MAIL | sent mail, about 95 analyzed | 2024-2026 | abstract only |
+| CHAT | owner statements | 2026 | stated only |
 
 ## Excluded as Evidence
 
