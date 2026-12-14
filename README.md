@@ -76,7 +76,7 @@ Name the skill in the prompt:
 - The skills also trigger from their descriptions. That is not guaranteed and was not tested with installed skills.
 - A subagent does not inherit installed skills: give it the absolute path of `common/skills/style-write/SKILL.md` in this checkout.
 - Order of precedence: the task instruction, then the target repository's own rules, then this guide.
-- Optional global instruction for `~/.claude/CLAUDE.md` or the agent's global file. It costs about 100 tokens per session, loads the skill only for substantial writing and is untested as a trigger. The commit line works even when the skill does not load (COMMIT-17). Without it, call the skills by hand.
+- Optional global instruction for any agent's global file, for example `~/.claude/CLAUDE.md` (Claude Code) or `~/.gemini/GEMINI.md` (Antigravity). It costs about 100 tokens per session, loads the skill only for substantial writing and is untested as a trigger. The commit line works even when the skill does not load (COMMIT-17). Without it, call the skills by hand.
 
 ```text
 Use the style-write skill before writing docs, PR text or an email, creating a file, or adding a new function or resource; skip it for questions and small edits that follow the surrounding code.
