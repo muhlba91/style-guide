@@ -14,6 +14,8 @@ This repository contains the owner's coding, documentation and writing style as 
 
 ## Layout
 
+This README has Layout, Rules and Skills sections instead of the infrastructure skeleton's middle, because the repository is a style guide.
+
 | Path | Content |
 | --- | --- |
 | `AGENTS.md`, `CLAUDE.md` | Working rules for agents. `CLAUDE.md` links to `AGENTS.md`. |
@@ -25,7 +27,7 @@ This repository contains the owner's coding, documentation and writing style as 
 | `common/skills/` | The skills `style-write`, `style-review`, `style-update`, `style-audit`. |
 | `.agents/skills/`, `.claude/skills` | Relative links to every skill (`make skills`). |
 | `OPEN-QUESTIONS.md` | Decisions still open. |
-| `CHANGELOG.md` | One line per rule change. |
+| `CHANGELOG.md` | One line per change to the guide. |
 | `common/retired.txt` | Retired rule IDs, never reused. |
 | `mise.toml`, `mise.lock`, `.pre-commit-config.yaml`, `.conform.yaml`, `.rumdl.toml` | Pinned tools, hooks and linter configs. |
 | `.github/`, `renovate.json` | CI workflows and Renovate. |
@@ -57,7 +59,7 @@ The loop: write, review, collect the owner's corrections, update, audit.
 make install
 ```
 
-This links every skill into `~/.claude/skills` and `~/.agents/skills` and needs only bash. Set `STYLE_GUIDE_SKILL_DIRS` (space separated) to use other folders. A link that points elsewhere is left alone and reported.
+This links every skill into `~/.claude/skills` and `~/.agents/skills` and needs only make and bash. Set `STYLE_GUIDE_SKILL_DIRS` (space separated) to use other folders. Links into this checkout and dangling links are replaced; anything else at the target is left alone and reported.
 
 The links point into this checkout. Keep it in place and run `make install` again after moving it. Do not copy the skill folders: a skill finds the guide by walking up from its link to `AGENTS.md` and stops with an error when there is none. Update with `git pull`, uninstall by removing the `style-*` links.
 
@@ -99,7 +101,7 @@ Haiku with the skill came close to Sonnet on small changes. On whole new reposit
 
 ### Token Load
 
-- `style-write` is small (a few hundred tokens), `core.md` about two thousand, each digest a few hundred to under two thousand. A task loads a few thousand tokens of the guide, never the full rules.
+- `style-write` is small (a few hundred tokens), `core.md` about 2500 tokens, each digest about 100 to 1900. A task loads a few thousand tokens of the guide and reads a full rule only when a digest rule is unclear.
 - Installed skills add their descriptions to every session (a couple of hundred tokens in total).
 - In the evaluation, a skilled run used about the same to 30 percent more tokens than an unskilled one. A `style-review` pass of a small change cost about as much again.
 
@@ -107,11 +109,17 @@ Haiku with the skill came close to Sonnet on small changes. On whole new reposit
 
 ## Continuous Integration and Automations
 
-- GitHub Actions: conform on commit messages, lint, actionlint, and the rule, digest and test checks (`.github/workflows/verify.yml`), plus dependency review, CodeQL and OpenSSF Scorecard.
-- Renovate Bot: keeps actions, pre-commit hooks and mise tools current (`renovate.json`).
+- GitHub Actions: [conform](https://github.com/siderolabs/conform) on commit messages, lint, [actionlint](https://github.com/rhysd/actionlint), and the rule, digest and test checks (`.github/workflows/verify.yml`), plus dependency review, [CodeQL](https://codeql.github.com) and [OpenSSF Scorecard](https://scorecard.dev).
+- [Renovate](https://docs.renovatebot.com) Bot: keeps actions, pre-commit hooks and mise tools current (`renovate.json`).
 
 ## Development
 
-Tool versions (mise, Python, shellcheck, actionlint, rumdl) are managed with mise: run `mise trust` and `mise install` once, then use `make check` for the gates of CI (conform runs on commit messages instead), `make digest` after a rule change and `make help` for the rest.
+Tool versions (Python, uv, [shellcheck](https://www.shellcheck.net), actionlint, [rumdl](https://github.com/rvben/rumdl)) are managed with mise: run `mise trust` and `mise install` once, then use `make check` for the lint, rule, digest and test gates, `make digest` after a rule change and `make help` for the rest.
+
+Install the commit hooks, including conform:
+
+```bash
+pre-commit install
+```
 
 Without mise, put python3, shellcheck, actionlint and rumdl on the PATH.

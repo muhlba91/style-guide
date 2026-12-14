@@ -30,7 +30,7 @@
 - Why: stated in the owner's working notes (ruff, markdownlint, shellcheck, yamllint; markdownlint became rumdl on 2026-12-04); narrowed 2026-11-23 because a linter that adds no signal only adds maintenance.
 - Good: the gates `ruff check`, `rumdl check`, `shellcheck` and `actionlint` all pass before the change is called done; no `yamllint` in a repo whose only YAML is workflows and tool configs.
 - Bad: ruff passes while the new `deploy.sh` and `README.md` were never linted; or yamllint added only because the repo has a `renovate.json` and workflows.
-- Source: stated 2026-11-15, lint every file type; stated 2026-11-23, only the linters that make sense for the repo; stated 2026-12-04, rumdl replaces markdownlint. Evidence: Observed: golangci-lint and ruff in the Go and Python repos; yamllint in several repos; shellcheck in 10 or more pre-commit configs plus CI; markdownlint configured in 5 repos, 3 of them evidence-eligible, since replaced by rumdl.
+- Source: stated 2026-11-15, lint every file type; stated 2026-11-23, only the linters that make sense for the repo; stated 2026-12-04, rumdl replaces markdownlint. Evidence: golangci-lint and ruff in the Go and Python repos; yamllint in several repos; shellcheck in 10 or more pre-commit configs plus CI; markdownlint configured in 5 repos, 3 of them evidence-eligible, since replaced by rumdl.
 - Check: judgment (pre-commit and CI run the configured linters; they do not enforce which linters fit)
 
 ## PRIN-43 · prefer · common · observed

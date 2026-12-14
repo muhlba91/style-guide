@@ -11,12 +11,12 @@ Evidence: the owner's own PRs and issues in onyx-client, onyx-homeassistant-inte
 - Source: onyx-client, onyx-homeassistant-integration, pulumi-proxmoxve 2023-2026.
 - Check: judgment (conform checks commit subjects, not PR titles)
 
-## PR-02 · must · common · observed
+## PR-02 · must · common · stated
 
-- Rule: Leave the PR body empty or one line: a `BREAKING CHANGE:` line, a `fix #N`, or one sentence of why; do not restate the diff.
+- Rule: Leave the PR body empty or one line: a `BREAKING CHANGE:` line, a `fix #N`, or one sentence of why; do not restate the diff. Exceptions: a PR that needs a longer body (PR-03) and a PR to a project that is not the owner's (PR-05).
 - Good: body `fix #12`.
 - Bad: a body that lists every changed file and restates the diff.
-- Source: 11 of 20 PRs empty in onyx-client, 11 of 18 in onyx-homeassistant-integration, 33 of 57 empty or one line in proxmox.
+- Source: stated 2026-12-14, PR body exceptions. Evidence: 11 of 20 PRs empty in onyx-client, 11 of 18 in onyx-homeassistant-integration, 33 of 57 empty or one line in proxmox.
 - Check: judgment
 
 ## PR-03 · lean · common · observed
@@ -68,9 +68,9 @@ Evidence: the owner's own PRs and issues in onyx-client, onyx-homeassistant-inte
 
 ## PR-10 · prefer · common · stated
 
-- Rule: Start every sentence lowercase in replies and issue bodies, the first one included; titles use Title Case. Use standard case in greetings and text to maintainers of other projects; keep code, versions and product names exact.
+- Rule: Start every sentence lowercase in replies and issue bodies, the first one included; issue titles use Title Case (PR-06). Use standard case in greetings and text to maintainers of other projects; keep code, versions and product names exact.
 - Why: about 70% of the owner's reply sentences start lowercase; titles, external PRs and greetings use standard case.
-- Source: stated 2026-11-18, reply case. Observed details: the greeting, external-maintainer and exact-name clauses; replies 2021-2026.
+- Source: stated 2026-11-18, reply case; stated 2026-12-14, issue titles only. Observed details: the greeting, external-maintainer and exact-name clauses; replies 2021-2026.
 - Check: judgment
 
 ## PR-11 · must · common · observed

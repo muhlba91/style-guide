@@ -5,7 +5,7 @@ Evidence: 14 service, IaC and config READMEs sharing one skeleton since 2023 (gi
 ## README-01 · must · common · stated
 
 - Rule: Build every repo README to one skeleton, in the order given under Good; library and client READMEs use README-10's middle; other deviations are decided per repo and noted in that repo.
-- Why: 11 of 14 service repos share it; libraries and clients use another middle (Installation, Usage, Configuration, Development), which is a per-repo exception.
+- Why: 11 of 14 service repos share it; libraries and clients use another middle (Installation, Configuration, Usage, Development), which is a per-repo exception.
 - Good: H1, badge row, one-sentence intro (`This repository contains the infrastructure as code (IaC) for X using Pulumi.`), `---`, Requirements, Creating, Destroying, Environment Variables or Secrets, `---`, Configuration (one H3 per block), `---`, Continuous Integration and Automations, Development.
 - Bad: a marketing paragraph before the purpose.
 - Source: stated 2026-11-18, README skeleton. Evidence: github-infrastructure, mail-services, vault, home-cluster, esphome, ring-mqtt, HA configuration, renovate-config, gitstream-config, agents/configuration.

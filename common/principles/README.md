@@ -50,7 +50,7 @@ Default files of a new repository. A soft guideline: add what the repo type or l
 
 ## Avoid (AI-Era Artifacts)
 
-AI-era artifacts to avoid. Material from 2026 that was written with AI help and contradicts the stated preferences. Do not copy it, and remove it in review.
+Material from 2026 that was written with AI help and contradicts the stated preferences. Do not copy it, and remove it in review.
 
 - Long documents and READMEs that grow with every change.
 - Banners, box-drawing characters, emoji, status symbols.

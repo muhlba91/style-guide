@@ -2,7 +2,7 @@
 
 Deltas against `../principles/`. Evidence: shared-library, github-infrastructure, vault, mail-services, home-cluster infrastructure, adguard provider, game-director, watermeter; 2023-2026. 2023 adguard code is built on an upstream template and is weaker evidence than 2025-26 code. The shared linter config is likewise an adopted upstream template, so it shows adoption, not authorship.
 
-Pulumi programs: see [pulumi.md](pulumi.md).
+Pulumi programs: see [`pulumi.md`](pulumi.md).
 
 ## GO-01 · must · go · observed
 

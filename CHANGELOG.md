@@ -1,6 +1,14 @@
 # Changelog
 
-One line per change to the rules: date, rule ID, what changed. Written by `style-update`. Retired IDs are in `common/retired.txt`.
+One line per change to the guide: date, what changed, with the rule ID where a rule changed. Written by `style-update`. Retired IDs are in `common/retired.txt`.
+
+## 2026-12-14
+
+- Documentation review: README-01, DOC and evidence wording, links and accuracy fixes; no rule changes its meaning or strength.
+- PR-02: PR-03 and PR-05 are exceptions (stated).
+- PY-13: test methods need no docstring (stated, PY-06).
+- K8S-02: the fixed layout files of K8S-01 keep their names (stated).
+- PR-10: Title Case applies to issue titles only, PR titles follow PR-01 (stated).
 
 ## 2026-12-13
 

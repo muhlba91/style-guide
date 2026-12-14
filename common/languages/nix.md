@@ -74,4 +74,4 @@ Evidence: homelab-router-infrastructure and dev-infrastructure (`nix/` trees, 20
 
 ## Not Covered
 
-Individual service modules, hardware and test files, expression style. A scope for Nix commit subjects was dropped as too weak.
+Individual service modules, hardware and test files, expression style.

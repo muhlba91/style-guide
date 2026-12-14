@@ -22,4 +22,4 @@ Deltas against `../principles/`. A rule that holds in several languages lives in
 
 ## Out of Scope
 
-Release-please config, CODEOWNERS, Pulumi stack YAML, teaching Terraform, Java, JavaScript and TypeScript, Jinja2 templates, systemd units, and JSON beyond Renovate.
+Release-please config beyond CI-07, CODEOWNERS, Pulumi stack YAML, teaching Terraform, Java, JavaScript and TypeScript, Jinja2 templates, systemd units, and JSON beyond Renovate.

@@ -22,7 +22,7 @@ Full rules, evidence and examples: `common/languages/python.md`.
 - PY-10 prefer: One class per module, named in snake_case after the concept; group modules in packages by kind (`data/`, `device/`, `enum/`, `exception/`, `utils/`); every folder has an `__init__.py` with a one-line docstring.
 - PY-11 prefer: Order imports standard library, third party, local; use relative imports inside the package and `collections.abc` for ABCs.
 - PY-12 prefer: Run pyright in CI of new Python projects. Observed: annotate public signatures with modern syntax (`X | None`, `list[str]`), never `Optional` or `typing.List`.
-- PY-13 must: Give every module, class and public function a docstring: a one-line summary with a period, then one `name: description` line per parameter, even an obvious one, without `Args:` and without types; this API documentation overrides PRIN-05 and PRIN-14.
+- PY-13 must: Give every module, class and public function except test methods (PY-06) a docstring: a one-line summary with a period, then one `name: description` line per parameter, even an obvious one, without `Args:` and without types; this API documentation overrides PRIN-05 and PRIN-14.
   Good: `identifier: the device identifier to cancel the command for`
   Bad: an `Args:` block with types.
 - PY-14 prefer: Close a multi-line docstring on the last text line, in all Python code.

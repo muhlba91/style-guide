@@ -13,10 +13,10 @@ Rules for all YAML are in `yaml.md`. Dockerfiles, DNS zone files and Home Assist
 
 ## K8S-02 · must · kubernetes · stated
 
-- Rule: Name manifest files `<kind>-<name>.yaml` in lowercase kebab-case with the `.yaml` extension. Exception: a file may bundle the tightly coupled resources of one app and carry the app name when the folder context makes the kinds clear (`external-services/app/templates/paseo.yaml`).
+- Rule: Name manifest files `<kind>-<name>.yaml` in lowercase kebab-case with the `.yaml` extension. Exception: a file may bundle the tightly coupled resources of one app and carry the app name when the folder context makes the kinds clear (`external-services/app/templates/paseo.yaml`). The fixed layout files of K8S-01 keep their names.
 - Good: `external-secret-mealie-db.yaml`, `postgresql-backup.yaml`; `paseo.yaml` bundling the Service, EndpointSlice, ListenerSet, HTTPRoute and TrafficPolicy of one external service.
 - Bad: `Secret_Mealie.yml`
-- Source: stated 2026-11-19, bundled files for tightly coupled app resources. Evidence: `.yaml` manifests in 4 of 5 manifest repos (home-cluster applications 835 against 4 `.yml`, infrastructure 19 against 1, kubernetes-applications 78 against 1, Home Assistant configuration 60 against 1); the teaching k8s-demos are mixed. The `.yml` to `.yaml` rename `4cf96084` is untrailered (weight 0.5), the counts are the independent source. Workflow files stay `.yml` (CI-08).
+- Source: stated 2026-11-19, bundled files for tightly coupled app resources; stated 2026-12-14, fixed layout files. Evidence: `.yaml` manifests in 4 of 5 manifest repos (home-cluster applications 835 against 4 `.yml`, infrastructure 19 against 1, kubernetes-applications 78 against 1, Home Assistant configuration 60 against 1); the teaching k8s-demos are mixed. The `.yml` to `.yaml` rename `4cf96084` is untrailered (weight 0.5), the counts are the independent source. Workflow files stay `.yml` (CI-08).
 - Check: judgment
 
 ## K8S-03 · prefer · kubernetes · observed
@@ -86,7 +86,7 @@ Rules for all YAML are in `yaml.md`. Dockerfiles, DNS zone files and Home Assist
 
 ## K8S-12 · prefer · kubernetes · stated
 
-- Rule: Define per-site values that more than one manifest uses once in `cluster-configuration.yaml` as SCREAMING_SNAKE variables grouped under lowercase comment headers; a value used by one manifest may stay a literal there (an exception to PRIN-25). The owner usually adds the entries by hand: propose a new variable instead of editing the file unprompted.
+- Rule: Define per-site values that more than one manifest uses once in `cluster-configuration.yaml` as SCREAMING_SNAKE variables grouped under lowercase comment headers; a value used by one manifest may stay a literal in that manifest (an exception to PRIN-25). The owner usually adds the entries by hand: propose a new variable instead of editing the file unprompted.
 - Source: stated 2026-11-19, shared per-site values only, entries added by the owner. Evidence: `sites/*/app-of-apps/cluster-configuration.yaml`. See PRIN-25.
 - Check: judgment
 
@@ -99,7 +99,7 @@ Rules for all YAML are in `yaml.md`. Dockerfiles, DNS zone files and Home Assist
 
 ## Avoid (AI-Era Artifacts)
 
-- AI-era artifacts: commented-out options kept as leftovers (`# ipFamilyPolicy: PreferDualStack` x5); only deliberate switches stay.
+- Commented-out options kept as leftovers (`# ipFamilyPolicy: PreferDualStack` x5); only deliberate switches stay.
 - Emoji or box-drawing in validation script output.
 - Vague repeated commit subjects for tuning runs (see COMMIT-12).
 

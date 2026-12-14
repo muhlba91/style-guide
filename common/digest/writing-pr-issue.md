@@ -7,7 +7,7 @@ Full rules, evidence and examples: `common/writing/pr-issue.md`.
 - PR-01 must: Make the PR title the commit subject: Conventional Commits, lowercase, imperative, with the `; fix #N` suffix when it applies.
   Good: title `feat: add retry option; fix #12`.
   Bad: title `Feat/retry-option`.
-- PR-02 must: Leave the PR body empty or one line: a `BREAKING CHANGE:` line, a `fix #N`, or one sentence of why; do not restate the diff.
+- PR-02 must: Leave the PR body empty or one line: a `BREAKING CHANGE:` line, a `fix #N`, or one sentence of why; do not restate the diff. Exceptions: a PR that needs a longer body (PR-03) and a PR to a project that is not the owner's (PR-05).
   Good: body `fix #12`.
   Bad: a body that lists every changed file and restates the diff.
 - PR-03 lean: In a longer PR body open with the change in one lowercase sentence, then a short list of what changed, then blockers as a task list with links.
@@ -19,7 +19,7 @@ Full rules, evidence and examples: `common/writing/pr-issue.md`.
 - PR-09 must: Reply to strangers in a friendly, direct tone: thank once, say what is known, say what is needed, give the next step; apologize plainly and once for a real own error or delay.
   Good: "thanks for the report. reproduced on 2.3; can you attach the debug log? then the fix is next."
   Bad: "Hopefully this should fix it!!!"
-- PR-10 prefer: Start every sentence lowercase in replies and issue bodies, the first one included; titles use Title Case. Use standard case in greetings and text to maintainers of other projects; keep code, versions and product names exact.
+- PR-10 prefer: Start every sentence lowercase in replies and issue bodies, the first one included; issue titles use Title Case (PR-06). Use standard case in greetings and text to maintainers of other projects; keep code, versions and product names exact.
 - PR-11 must: Ask for missing facts as a short list, each with a purpose: version, debug logs, a minimal program, output of the failing command; ask the reporter to redact secrets.
   Good: "to narrow this down, please send: the version, the debug log (redact tokens), and the output of the failing command."
   Bad: "Doesn't work for me either, any news?" or "Please provide more info."

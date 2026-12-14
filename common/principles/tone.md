@@ -29,7 +29,7 @@
 ## PRIN-11 · must · common · observed
 
 - Rule: Do not use em dashes; use a colon, comma, semicolon or parentheses; use `->` only in commands.
-- Why: strongest authorship fingerprint.
+- Why: the most reliable sign of AI-written text in the evidence.
 - Good: `v6-only features are unavailable; their calls fail.`
 - Bad: the same sentence with an em dash between the clauses.
 - Source: 0 em dashes in 8 human README sets and about 95 emails; 13 to 20 per file in AI-assisted docs (applications, teaching documents), 2026.

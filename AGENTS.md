@@ -12,7 +12,7 @@ The owner's coding, documentation and writing style as rules with evidence, plus
 - `common/skills/`: `style-write`, `style-review`, `style-update`, `style-audit`. `.agents/skills/` and `.claude/skills` link to them (`make skills`).
 - `common/retired.txt`: retired rule IDs, never reused.
 - `OPEN-QUESTIONS.md`: decisions the owner has not made. Rules with status `open` point to an entry.
-- `.github/`, `renovate.json`: CI (conform, lint, rules, digests, tests, dependency review, CodeQL, Scorecard) and Renovate. `make check` runs the same gates locally, except conform, which pre-commit runs on the commit message.
+- `.github/`, `renovate.json`: CI (conform, lint, rules, digests, tests, dependency review, CodeQL, Scorecard) and Renovate. `make check` runs the lint, rule, digest and test gates; conform runs in pre-commit, scans only in CI.
 - `work/`: gitignored scratch and audit reports. Never commit it.
 
 ## Rule Format

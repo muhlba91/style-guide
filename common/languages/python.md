@@ -88,11 +88,11 @@ Deltas against `../principles/`. Evidence: onyx-client (2021-2026), onyx-homeass
 
 ## PY-13 · must · python · stated
 
-- Rule: Give every module, class and public function a docstring: a one-line summary with a period, then one `name: description` line per parameter, even an obvious one, without `Args:` and without types; this API documentation overrides PRIN-05 and PRIN-14.
+- Rule: Give every module, class and public function except test methods (PY-06) a docstring: a one-line summary with a period, then one `name: description` line per parameter, even an obvious one, without `Args:` and without types; this API documentation overrides PRIN-05 and PRIN-14.
 - Why: callers must know from the rendered docs what each argument does. Types live in the signature.
 - Good: `identifier: the device identifier to cancel the command for`
 - Bad: an `Args:` block with types.
-- Source: stated 2026-11-18, parameter lines. Evidence: 70+ modules since 2021, parameter block from 2023; AI-era files keep the format.
+- Source: stated 2026-11-18, parameter lines; stated 2026-12-14, test methods excepted. Evidence: 70+ modules since 2021, parameter block from 2023; AI-era files keep the format.
 - Check: judgment
 
 ## PY-14 · prefer · python · stated

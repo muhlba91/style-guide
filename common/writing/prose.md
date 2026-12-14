@@ -88,7 +88,7 @@ Deltas for documentation text. Evidence: 20 READMEs, docs commits, onyx-client, 
 ## DOC-14 · prefer · common · observed
 
 - Rule: Document a breaking release with a version-mapping row, a "Migration from A to B" section and a `BREAKING CHANGE:` commit footer.
-- Good: mark "deprecated, removed in X" in the row; one bullet per change in the section (old name -> new name).
+- Good: mark "deprecated, removed in X" in the row; one bullet per change in the section (old name, new name).
 - Source: onyx-client `36900b6` (2026-11), adguard "Migrations" with one H3 per hop (2024-03, human).
 - Check: judgment
 
