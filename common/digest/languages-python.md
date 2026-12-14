@@ -30,13 +30,10 @@ Full rules, evidence and examples: `common/languages/python.md`.
 - PY-16 prefer: End exception names in `Exception`, not `Error`. Observed: use snake_case modules and functions, PascalCase classes, UPPER_SNAKE constants in `const.py`, and a leading underscore to mark internals (`_helper`, `self._client`); dunder methods (`__str__`) and `_LOGGER = logging.getLogger(__name__)` are fine.
 - PY-18 must: Python: write log messages lowercase without a period in new or substantially rewritten code and fix existing ones when you touch them (PRIN-32).
   Good: `"adding %s hella_onyx light entities"`
-- PY-19 lean: Example only, not a rule: onyx-client returns `None` or `False` and logs on an unusable API response, and raises only for rejected credentials or invalid configuration.
 - PY-20 prefer: Catch specific exception types, chain with `raise ... from ex`, and use broad `except Exception` only at a task boundary with a logged reason.
 - PY-21 prefer: Prefer plain literals and `.get("key")`: `[]` not `list()`, no redundant `None` default, `is None` checks.
-- PY-22 lean: Example only, not a rule: onyx-client v12 uses `asyncio.timeout` and async iteration and leaves the session and loop to the caller.
 - PY-23 prefer: In integrations follow the upstream Home Assistant developer documentation.
 - PY-24 prefer: Publish libraries with `poetry-core`, trusted publishing and release-please; an integration uses `package-mode = false` and pins the library version in `manifest.json`.
-- PY-25 lean: Example only, not a rule: the deprecated node-red backup_restore CLI uses `click` with one function per command.
 - PY-26 prefer: Use `@dataclass` for new value objects that compare all fields; keep plain classes for entities that compare by identifier or run logic in `__init__`; leave existing classes unchanged.
 
 Avoid (AI-Era Artifacts):

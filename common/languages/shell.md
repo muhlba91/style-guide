@@ -65,12 +65,12 @@ Deltas against `../principles/`. Evidence: provisioning assets in vault and mail
 - Source: stated 2026-11-18, template suffix. Evidence: vault 20+ and mail-services 15+ assets.
 - Check: judgment
 
-## SH-10 · must · shell · observed
+## SH-10 · must · shell · stated
 
 - Rule: In scripts embedded in Flux manifests write shell variables as `$${VAR}` and Flux substitutions as `${VAR}`.
 - Good: `echo "$${HOST} uses ${CLUSTER_NAME}"` in a ConfigMap script (shell `HOST`, Flux `CLUSTER_NAME`).
 - Bad: `echo "${HOST}"` for a shell variable, which Flux replaces with an empty string.
-- Source: home-cluster applications `configmap-scripts.yaml`; the only repo with that mechanism.
+- Source: stated 2026-12-14, Flux escaping in scripts. Evidence: home-cluster applications `configmap-scripts.yaml`; the only repo with that mechanism.
 - Check: judgment
 
 ## SH-11 · lean · shell · observed

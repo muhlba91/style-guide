@@ -30,12 +30,12 @@
 - Source: stated 2026-11-18, log message case. Observed details: the message names the failing operation and the offending value. Evidence: Go adguard, watermeter (`%q` values); Python library (sentence case) and integration (lowercase), each stable since 2021 or 2023.
 - Check: judgment
 
-## PRIN-33 · must · common · observed
+## PRIN-33 · must · common · stated
 
 - Rule: Remove debug prints before committing.
 - Good: the commit contains only the fix; the `print(resp)` used while debugging is gone.
 - Bad: `print("here", resp)` left in the client code.
-- Source: onyx-client `f267b8c`, `5b14d2a` (2021, human); 0 prints in source today.
+- Source: stated 2026-12-14, debug prints. Evidence: onyx-client `f267b8c`, `5b14d2a` (2021, human); 0 prints in source today.
 - Check: judgment
 
 ## PRIN-34 · lean · common · observed

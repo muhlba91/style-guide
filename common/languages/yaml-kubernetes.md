@@ -71,11 +71,11 @@ Rules for all YAML are in `yaml.md`. Dockerfiles, DNS zone files and Home Assist
 - Source: mealie, litellm, immich, HA.
 - Check: judgment
 
-## K8S-10 · prefer · kubernetes · observed
+## K8S-10 · prefer · kubernetes · stated
 
 - Rule: Create one `ExternalSecret` (the cluster's current API version, store `vault-auth`) per consumer secret and spell out `conversionStrategy: Default`, `decodingStrategy: None`, `key` and `property`; use SOPS only for bootstrap (`secret-*.enc.yaml`).
 - Why: repo-specific: one repo (home-cluster applications).
-- Source: all `external-secret-*.yaml`. See PRIN-26.
+- Source: stated 2026-12-14, spelled-out remote reference fields. Evidence: all `external-secret-*.yaml`. See PRIN-26.
 - Check: judgment (gitleaks catches committed secrets, not this layout)
 
 ## K8S-11 · prefer · kubernetes · stated

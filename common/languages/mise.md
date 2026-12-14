@@ -4,11 +4,11 @@ Deltas against `../principles/` (PRIN-39 holds the pinning rule). Evidence: `mis
 
 ## MISE-01 · must · mise · stated
 
-- Rule: In every repo, pin each tool exactly in `mise.toml` and commit a lockfile (PRIN-39).
-- Why: exact pins and a lockfile in every repo are the owner's standard.
-- Good: `[tools]` with `go = "1.25.3"`, `lockfile = true` under `[settings]` and a committed `mise.lock`.
-- Bad: `[tools]` with `go = "latest"` and no `lockfile`.
-- Source: stated 2026-11-18, mise pins. Evidence: `mise.toml` and `mise.lock` in 31 repos.
+- Rule: Set `lockfile = true` under `[settings]` in `mise.toml` (PRIN-39).
+- Why: without the setting no lockfile is written.
+- Good: `[settings]` with `lockfile = true`.
+- Bad: a `mise.toml` with no `lockfile` setting.
+- Source: stated 2026-11-18, mise pins; stated 2026-12-14, reduced to the setting. Evidence: `mise.toml` and `mise.lock` in 31 repos.
 - Check: judgment (mise runs the file but does not check the pins)
 
 ## MISE-02 · prefer · mise · observed

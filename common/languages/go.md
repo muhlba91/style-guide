@@ -86,12 +86,6 @@ Pulumi programs: see [`pulumi.md`](pulumi.md).
 - Source: stated 2026-11-18, error handling by project type; the owner decided new library code wraps, whatever shared-library does today (0 `%w`, legacy). Evidence: adguard 2023, watermeter 2026, game-director 2026.
 - Check: tool:golangci-lint (`errorlint`)
 
-## GO-13 · lean · go · observed
-
-- Rule: Example only, not a rule: vault validates a config struct by collecting all problems with the field path as prefix and returning them joined.
-- Source: vault `bgp/validate.go`, 2026, one repo; API design of one program.
-- Check: judgment
-
 ## GO-14 · prefer · go · observed
 
 - Rule: Services read configuration from environment variables through `caarlos0/env/v11` into one struct with `env` and `envDefault` tags; `Init()` exits on a parse error.

@@ -9,6 +9,10 @@ One line per change to the guide: date, what changed, with the rule ID where a r
 - PY-13: test methods need no docstring (stated, PY-06).
 - K8S-02: the fixed layout files of K8S-01 keep their names (stated).
 - PR-10: Title Case applies to issue titles only, PR titles follow PR-01 (stated).
+- SH-10, PRIN-33, K8S-10: confirmed (stated).
+- MISE-01: reduced to the `lockfile = true` setting, pins stay in PRIN-39 (stated).
+- GO-13, PY-19, PY-22, PY-25: retired, they were examples and not rules (stated).
+- Rule format: a Rule may take more than one sentence, Bad is optional (stated).
 
 ## 2026-12-13
 

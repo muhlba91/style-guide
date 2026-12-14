@@ -24,7 +24,6 @@ Full rules, evidence and examples: `common/languages/go.md`.
 - GO-12 must: In new or substantially rewritten Go code in libraries (including pulumi/shared-library) and services, wrap errors with `%w` and add context; existing code stays unless touched. Pulumi programs log and return unchanged (PULUMI-02). [tool:golangci-lint]
   Good: `fmt.Errorf("failed to create the adguard client: %w", err)`
   Bad: `return err` with no context in a new library function.
-- GO-13 lean: Example only, not a rule: vault validates a config struct by collecting all problems with the field path as prefix and returning them joined.
 - GO-14 prefer: Services read configuration from environment variables through `caarlos0/env/v11` into one struct with `env` and `envDefault` tags; `Init()` exits on a parse error.
 - GO-15 prefer: Document every config struct field with a doc comment that includes unit and default, written as GO-17 requires (starts with the identifier, ends with a period).
 - GO-16 prefer: Use `log/slog` for new services; Pulumi programs keep zerolog (log prefixes: PULUMI-04). [tool:golangci-lint]

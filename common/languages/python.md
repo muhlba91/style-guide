@@ -122,12 +122,6 @@ Deltas against `../principles/`. Evidence: onyx-client (2021-2026), onyx-homeass
 - Source: stated 2026-11-18, log message case. Evidence: HA `__init__.py`, `cover.py`; library `client.py` still uses sentence case.
 - Check: judgment
 
-## PY-19 · lean · python · observed
-
-- Rule: Example only, not a rule: onyx-client returns `None` or `False` and logs on an unusable API response, and raises only for rejected credentials or invalid configuration.
-- Source: `client.py` since 2021; API design of one library.
-- Check: judgment
-
 ## PY-20 · prefer · python · observed
 
 - Rule: Catch specific exception types, chain with `raise ... from ex`, and use broad `except Exception` only at a task boundary with a logged reason.
@@ -140,12 +134,6 @@ Deltas against `../principles/`. Evidence: onyx-client (2021-2026), onyx-homeass
 - Source: `63843cd`, `dfd8c9c` (2026), committed by the owner; 2021-2024 code used the long forms.
 - Check: judgment (ruff `C408` helps if selected; nothing is selected)
 
-## PY-22 · lean · python · observed
-
-- Rule: Example only, not a rule: onyx-client v12 uses `asyncio.timeout` and async iteration and leaves the session and loop to the caller.
-- Source: onyx-client v12 migration list; API design of one library.
-- Check: judgment
-
 ## PY-23 · prefer · python · observed
 
 - Rule: In integrations follow the upstream Home Assistant developer documentation.
@@ -157,12 +145,6 @@ Deltas against `../principles/`. Evidence: onyx-client (2021-2026), onyx-homeass
 
 - Rule: Publish libraries with `poetry-core`, trusted publishing and release-please; an integration uses `package-mode = false` and pins the library version in `manifest.json`.
 - Source: `b747f7c`, `0439942` (2023), 3 of 3 repos; one project family.
-- Check: judgment
-
-## PY-25 · lean · python · observed
-
-- Rule: Example only, not a rule: the deprecated node-red backup_restore CLI uses `click` with one function per command.
-- Source: one deprecated repo.
 - Check: judgment
 
 ## PY-26 · prefer · python · stated
