@@ -78,3 +78,12 @@ Deltas against `../principles/`. Evidence: workflows in home-cluster application
 - Bad: workflows linted by yamllint only, or an actionlint job that is not required to pass.
 - Source: stated 2026-11-23, actionlint in all repos with workflows.
 - Check: tool:actionlint
+
+## CI-12 · prefer · github-actions · stated
+
+- Rule: Omit `name:` on workflow steps; add one only to tell repeated steps of the same action apart.
+- Why: step labels add noise when the action or command already says what runs.
+- Good: `- run: make test`, or `name:` on repeated `aquasecurity/trivy-action` steps.
+- Bad: `- name: Run tests` above `- run: make test`.
+- Source: stated 2026-12-19, step names in workflows; consistent with watermeter and external-dns-provider-adguard.
+- Check: judgment

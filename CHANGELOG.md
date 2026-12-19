@@ -8,6 +8,7 @@ All stated.
 
 - ADR-01 to ADR-07 (new family, `common/writing/adr.md`): architecture decision records, with a template; ADR-01 is also in the PR digest.
 - DOC-02: the H1 of a decision record carries its number.
+- CI-12 (new): omit `name:` on workflow steps unless telling repeated steps of the same action apart.
 
 ## 2026-12-14
 

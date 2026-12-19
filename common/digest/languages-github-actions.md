@@ -26,3 +26,4 @@ Full rules, evidence and examples: `common/languages/github-actions.md`.
 - CI-11 must: Run actionlint in every repo with GitHub Actions workflows, as a pre-commit hook and as a job of the verify or pull request workflow that is a required check; install it in CI with `jdx/mise-action` and pin it in `mise.toml` (PRIN-50). [tool:actionlint]
   Good: a `.pre-commit-config.yaml` hook `rhysd/actionlint` and an `actionlint` job in the pull request workflow that runs `actionlint`, with the job in the required status checks.
   Bad: workflows linted by yamllint only, or an actionlint job that is not required to pass.
+- CI-12 prefer: Omit `name:` on workflow steps; add one only to tell repeated steps of the same action apart.
