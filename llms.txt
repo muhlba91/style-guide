@@ -11,7 +11,7 @@
 
 - [`common/principles/README.md`](common/principles/README.md): rules across languages
 - [`common/languages/README.md`](common/languages/README.md): deltas per language
-- [`common/writing/README.md`](common/writing/README.md): README, runbook, prose, commit, PR, email, chat
+- [`common/writing/README.md`](common/writing/README.md): README, runbook, decision record, prose, commit, PR, email, chat
 - [`common/digest/README.md`](common/digest/README.md): which digest to read per artifact
 - [`common/digest/core.md`](common/digest/core.md): the core rules, read for every task
 - [`CHANGELOG.md`](CHANGELOG.md): rule changes

@@ -33,3 +33,6 @@ Full rules, evidence and examples: `common/writing/pr-issue.md`.
   Bad: a body ending in a "Generated with ..." line or a `Co-Authored-By:` AI trailer.
 - DOC-26 prefer: Order issues and findings by impact, highest first.
 - DOC-27 lean: Expand an unfamiliar acronym once when readers outside the team will see it.
+- ADR-01 must: Add a decision record (ADR) in the same pull request when a choice is costly to reverse and had real alternatives; write none for choices that are cheap to swap, and prefer too few over too many.
+  Good: a record for the UI framework, the API style or the Content Security Policy.
+  Bad: a record for the linter, a command line library or the folder layout.

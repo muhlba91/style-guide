@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RULE_DIRS = ("common/principles", "common/languages", "common/writing")
 FAMILIES = {
     "PRIN", "GO", "PY", "SH", "K8S", "CI", "RENOV", "MISE", "NIX", "TYPST",
-    "DOC", "README", "RB", "COMMIT", "PR", "MAIL", "CHAT", "PULUMI", "YAML", "CONF", "MAKE",
+    "DOC", "README", "RB", "ADR", "COMMIT", "PR", "MAIL", "CHAT", "PULUMI", "YAML", "CONF", "MAKE",
 }  # fmt: skip
 HEADER = re.compile(r"^## ([A-Z][A-Z0-9]*)-(\d{2}) · (must|prefer|lean) · ([a-z-]+) · (stated|observed|open)\s*$")
 RULE_LIKE = re.compile(r"^#{2,3} [A-Z][A-Z0-9]*-\d")
@@ -47,7 +47,7 @@ FILE_FAMILIES = {
     "go.md": {"GO"}, "pulumi.md": {"PULUMI"}, "python.md": {"PY"}, "shell.md": {"SH"},
     "yaml-kubernetes.md": {"K8S"}, "yaml.md": {"YAML"}, "makefile.md": {"MAKE"}, "config-other.md": {"CONF"}, "github-actions.md": {"CI"}, "renovate.md": {"RENOV"},
     "mise.md": {"MISE"}, "nix.md": {"NIX"}, "typst.md": {"TYPST"},
-    "prose.md": {"DOC"}, "repo-readme.md": {"README"}, "runbook.md": {"RB"},
+    "prose.md": {"DOC"}, "repo-readme.md": {"README"}, "runbook.md": {"RB"}, "adr.md": {"ADR"},
     "commit.md": {"COMMIT"}, "pr-issue.md": {"PR"}, "email.md": {"MAIL"}, "chat.md": {"CHAT"},
 }  # fmt: skip
 

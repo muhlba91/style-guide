@@ -2,6 +2,13 @@
 
 One line per change to the guide: date, what changed, with the rule ID where a rule changed. Written by `style-update`. Retired IDs are in `common/retired.txt`.
 
+## 2026-12-19
+
+All stated.
+
+- ADR-01 to ADR-07 (new family, `common/writing/adr.md`): architecture decision records, with a template; ADR-01 is also in the PR digest.
+- DOC-02: the H1 of a decision record carries its number.
+
 ## 2026-12-14
 
 - Documentation review: README-01, DOC and evidence wording, links and accuracy fixes; no rule changes its meaning or strength.

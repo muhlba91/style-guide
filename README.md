@@ -21,7 +21,7 @@ This README has Layout, Rules and Skills sections instead of the infrastructure 
 | `AGENTS.md`, `CLAUDE.md` | Working rules for agents. `CLAUDE.md` links to `AGENTS.md`. |
 | `common/principles/` | Rules across languages and artifacts. |
 | `common/languages/` | Deltas per language or file type. |
-| `common/writing/` | README, runbook, prose, commit, PR and issue text, email, chat. |
+| `common/writing/` | README, runbook, decision record, prose, commit, PR and issue text, email, chat. |
 | `common/evidence/` | Method, weighting and sources behind the rules. |
 | `common/digest/` | Generated lean digests of the rules, read by the write and review skills (`make digest`). |
 | `common/skills/` | The skills `style-write`, `style-review`, `style-update`, `style-audit`. |
@@ -38,7 +38,7 @@ This README has Layout, Rules and Skills sections instead of the infrastructure 
 
 ## Rules
 
-Rule format, strength and status: see `AGENTS.md`. The rules cover Go, Pulumi, Python, shell, Kubernetes YAML, GitHub Actions, Renovate, mise, Nix, Typst, Makefiles, container, DNS and Home Assistant configuration, READMEs, runbooks, docs, commit messages, PR and issue text, email and chat. This is a personal style guide: fork it and make it yours by changing the rules.
+Rule format, strength and status: see `AGENTS.md`. The rules cover Go, Pulumi, Python, shell, Kubernetes YAML, GitHub Actions, Renovate, mise, Nix, Typst, Makefiles, container, DNS and Home Assistant configuration, READMEs, runbooks, decision records, docs, commit messages, PR and issue text, email and chat. This is a personal style guide: fork it and make it yours by changing the rules.
 
 To change a rule, ask `style-update`, or edit the rule file, run `make digest` and `make check`, and add a line to `CHANGELOG.md`. Never reuse a retired ID.
 

@@ -9,7 +9,7 @@ Guide root: the nearest parent of this folder (resolve it with `realpath`) that 
 
 ## Steps
 
-1. List the artifact types in the task: code, configuration, README or docs, agent file, runbook, commit, PR or issue, email, chat.
+1. List the artifact types in the task: code, configuration, README or docs, agent file, runbook, decision record, commit, PR or issue, email, chat.
 2. Follow the precedence in `AGENTS.md`.
 3. Read `common/digest/core.md`, then the digests that `common/digest/README.md` lists for each artifact.
 4. Look at the target repository for what the guide leaves open. Copy no pattern that a rule forbids.

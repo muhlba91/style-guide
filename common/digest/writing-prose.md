@@ -5,7 +5,7 @@
 Full rules, evidence and examples: `common/writing/prose.md`.
 
 - DOC-01 prefer: Describe a thing in one clause; in a list of fragments use no trailing period, in a list of full sentences use periods, and do not mix inside one list.
-- DOC-02 must: Write headings in Title Case without trailing punctuation, one H1, no skipped levels; number only the steps of an ordered how-to.
+- DOC-02 must: Write headings in Title Case without trailing punctuation, one H1, no skipped levels; number only the steps of an ordered how-to and the H1 of a decision record (ADR-02).
   Good: `## Continuous Integration and Automations`
 - DOC-03 must: Link on first mention as `[Name](url)`, wrap bare URLs in `<...>`, link internal files with a backticked relative path (a link whose label is a backticked path is fine), and use anchors for in-page jumps.
   Good: link `[Renovate](url)` once, wrap `<https://example.org/docs>`, and point to ``docs/setup.md`` in backticks.

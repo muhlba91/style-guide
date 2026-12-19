@@ -19,6 +19,7 @@ Read `core.md` for every task, then the digests for the artifacts. A rule's Why 
 | Makefile | `languages-makefile.md` |
 | README | `writing-repo-readme.md`, `writing-prose.md` |
 | Runbook, docs | `writing-runbook.md`, `writing-prose.md` |
+| Decision record (ADR) | `writing-adr.md`, `writing-prose.md` |
 | Commit | `writing-commit.md` |
 | PR, issue | `writing-pr-issue.md` |
 | Email | `writing-email.md` |

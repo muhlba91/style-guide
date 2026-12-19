@@ -11,9 +11,9 @@ Deltas for documentation text. Evidence: 20 READMEs, docs commits, onyx-client, 
 
 ## DOC-02 · must · common · observed
 
-- Rule: Write headings in Title Case without trailing punctuation, one H1, no skipped levels; number only the steps of an ordered how-to.
+- Rule: Write headings in Title Case without trailing punctuation, one H1, no skipped levels; number only the steps of an ordered how-to and the H1 of a decision record (ADR-02).
 - Good: `## Continuous Integration and Automations`
-- Source: headings of the Tier 1 READMEs from 2023 on use Title Case without trailing punctuation; sentence-case headings occur only in AI-assisted docs from 2026.
+- Source: headings of the Tier 1 READMEs from 2023 on use Title Case without trailing punctuation; sentence-case headings occur only in AI-assisted docs from 2026. Decision record exception: stated 2026-12-19, ADR format.
 - Check: judgment (rumdl `MD001` and `MD025` cover levels)
 
 ## DOC-03 · must · common · observed
