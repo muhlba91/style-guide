@@ -15,7 +15,7 @@ Deltas against `../principles/`. A rule that holds in several languages lives in
 | [`python.md`](python.md) | PY-01 to 16, PY-18, PY-20, PY-21, PY-23, PY-24, PY-26 | Python |
 | [`renovate.md`](renovate.md) | RENOV-01 to 06 | Renovate |
 | [`shell.md`](shell.md) | SH-01 to 12 | shell scripts |
-| [`typst.md`](typst.md) | TYPST-01 to 03 | Typst documents |
+| [`typst.md`](typst.md) | TYPST-01 to 07 | Typst documents and slide decks |
 | [`yaml-kubernetes.md`](yaml-kubernetes.md) | K8S-01 to 13 | Kubernetes and Helm YAML |
 | [`yaml.md`](yaml.md) | YAML-01 to 04 | all YAML files |
 | [`config-other.md`](config-other.md) | CONF-01 to 03 | Dockerfile, DNS, Home Assistant YAML |

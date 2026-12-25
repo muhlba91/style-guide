@@ -130,6 +130,11 @@ class NewChecksTest(unittest.TestCase):
         errors = check_rules.index_errors("r", readme, {"a.md": {"PRIN-01", "PRIN-02", "PRIN-04"}})
         self.assertEqual(len(errors), 1)
 
+    def test_index_row_with_backticked_label_is_checked(self):
+        readme = "| [`a.md`](a.md) | PRIN-01 to 02 | x |\n"
+        errors = check_rules.index_errors("r", readme, {"a.md": {"PRIN-01"}})
+        self.assertEqual(len(errors), 1)
+
     def test_oq_affects_both_directions(self):
         oq = "### OQ-01 Title\n\n- Affects: PRIN-01, PRIN-02.\n"
         warnings = check_rules.oq_warnings(oq, {"PRIN-01": {"OQ-01"}, "PRIN-03": {"OQ-01"}})

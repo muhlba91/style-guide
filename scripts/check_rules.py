@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RULE_DIRS = ("common/principles", "common/languages", "common/writing")
 FAMILIES = {
-    "PRIN", "GO", "PY", "SH", "K8S", "CI", "RENOV", "MISE", "NIX", "TYPST",
+    "LECT", "PRIN", "GO", "PY", "SH", "K8S", "CI", "RENOV", "MISE", "NIX", "TYPST",
     "DOC", "README", "RB", "ADR", "COMMIT", "PR", "MAIL", "CHAT", "PULUMI", "YAML", "CONF", "MAKE",
 }  # fmt: skip
 HEADER = re.compile(r"^## ([A-Z][A-Z0-9]*)-(\d{2}) · (must|prefer|lean) · ([a-z-]+) · (stated|observed|open)\s*$")
@@ -26,7 +26,7 @@ REQUIRED = ("Rule", "Source", "Check")
 TOOL_NAME = re.compile(r"tool:([\w.-]+)")
 STATED_SOURCE = re.compile(r"^stated \d{4}-\d{2}-\d{2}")
 RULE_ID = re.compile(r"[A-Z][A-Z0-9]*-\d{2}")
-INDEX_ROW = re.compile(r"^\| \[([\w.-]+\.md)\]\([^)]*\) \| ([^|]+) \|")
+INDEX_ROW = re.compile(r"^\| \[`?([\w.-]+\.md)`?\]\([^)]*\) \| ([^|]+) \|")
 INDEX_RANGE = re.compile(r"([A-Z][A-Z0-9]*)-(\d{2})(?: to (?:[A-Z][A-Z0-9]*-)?(\d{2}))?")
 
 # Tools that a `Check: tool:<name>` may name. Derived 2026-11 by listing which tools are
@@ -48,7 +48,7 @@ FILE_FAMILIES = {
     "yaml-kubernetes.md": {"K8S"}, "yaml.md": {"YAML"}, "makefile.md": {"MAKE"}, "config-other.md": {"CONF"}, "github-actions.md": {"CI"}, "renovate.md": {"RENOV"},
     "mise.md": {"MISE"}, "nix.md": {"NIX"}, "typst.md": {"TYPST"},
     "prose.md": {"DOC"}, "repo-readme.md": {"README"}, "runbook.md": {"RB"}, "adr.md": {"ADR"},
-    "commit.md": {"COMMIT"}, "pr-issue.md": {"PR"}, "email.md": {"MAIL"}, "chat.md": {"CHAT"},
+    "commit.md": {"COMMIT"}, "pr-issue.md": {"PR"}, "email.md": {"MAIL"}, "chat.md": {"CHAT"}, "lecture-slides.md": {"LECT"},
 }  # fmt: skip
 
 
