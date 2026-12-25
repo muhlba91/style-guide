@@ -1,6 +1,6 @@
 # Typst
 
-Evidence: curriculum-vitae only (one human edit `1ba2f15`, 2026-10; CI `58eeb98`, 2026-08). One repo, so no rule is above `prefer`. Deltas against `../principles/` and `../writing/prose.md`.
+Evidence: curriculum-vitae (one human edit `1ba2f15`, 2026-10; CI `58eeb98`, 2026-08) and, for slide decks, a course material repo (2026-12). Deltas against `../principles/` and `../writing/prose.md`.
 
 ## TYPST-01 · prefer · typst · observed
 
@@ -20,4 +20,29 @@ Evidence: curriculum-vitae only (one human edit `1ba2f15`, 2026-10; CI `58eeb98`
 
 - Rule: Write dates as `MM/YYYY - MM/YYYY`, the title line as `Role · Role · Role`, and contact items separated by `|`; extract repeated markup into named helpers (`contact-item`, `contact-sep`).
 - Source: `1ba2f15`.
+- Check: judgment
+
+## TYPST-04 · prefer · typst · stated
+
+- Rule: In slide decks, keep topic files free of course facts and pass those in from the course's own files.
+- Source: stated 2026-12-25, lecture deck code.
+- Check: judgment
+
+## TYPST-05 · must · typst · stated
+
+- Rule: In slide decks, wrap exercises in the repository's exercise slide function (such as `exercise-slide`) so a build can leave them out; discussion prompts may stay plain slides.
+- Good: `#let slide-bug-reports-task() = advanced-exercise-slide[...]`
+- Source: stated 2026-12-25, lecture deck code.
+- Check: judgment
+
+## TYPST-06 · prefer · typst · stated
+
+- Rule: In slide decks, leave table styling to the shared theme; set no borders or fills on a single table.
+- Source: stated 2026-12-25, slide tables.
+- Check: judgment
+
+## TYPST-07 · prefer · typst · stated
+
+- Rule: Render every changed slide and look at it for overflow and lost characters.
+- Source: stated 2026-12-25, slide rendering.
 - Check: judgment

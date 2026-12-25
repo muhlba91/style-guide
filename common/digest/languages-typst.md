@@ -7,3 +7,8 @@ Full rules, evidence and examples: `common/languages/typst.md`.
 - TYPST-01 prefer: Format with `typstyle --wrap-text=sentence --line-width 160` locally and in CI; build through a script that downloads fonts into a git-ignored `fonts/`. [tool:typstyle]
 - TYPST-02 lean: Write CV bullets one achievement per bullet, verb first, with concrete scope (customers, team size, technology), semicolon-chained clauses, no first person and no self-praise.
 - TYPST-03 lean: Write dates as `MM/YYYY - MM/YYYY`, the title line as `Role · Role · Role`, and contact items separated by `|`; extract repeated markup into named helpers (`contact-item`, `contact-sep`).
+- TYPST-04 prefer: In slide decks, keep topic files free of course facts and pass those in from the course's own files.
+- TYPST-05 must: In slide decks, wrap exercises in the repository's exercise slide function (such as `exercise-slide`) so a build can leave them out; discussion prompts may stay plain slides.
+  Good: `#let slide-bug-reports-task() = advanced-exercise-slide[...]`
+- TYPST-06 prefer: In slide decks, leave table styling to the shared theme; set no borders or fills on a single table.
+- TYPST-07 prefer: Render every changed slide and look at it for overflow and lost characters.

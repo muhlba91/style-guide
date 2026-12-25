@@ -2,6 +2,18 @@
 
 One line per change to the guide: date, what changed, with the rule ID where a rule changed. Written by `style-update`. Retired IDs are in `common/retired.txt`.
 
+## 2026-12-25
+
+All stated.
+
+- LECT-01 to LECT-15 (new family, `common/writing/lecture-slides.md`): content and form of lecture slides.
+- TYPST-04 to TYPST-07 (new): slide deck code, tables and rendering.
+- PRIN-11: `->` is allowed on lecture slides.
+- PRIN-51: lecture slides may recap and repeat.
+- PRIN-04, PRIN-05: exceptions for lecture slide prompts and repetition.
+- PRIN-11: an en dash may separate the parts of a lecture slide subheader.
+- Index check: rows with backticked labels are now checked; the Typst index is corrected.
+
 ## 2026-12-19
 
 All stated.

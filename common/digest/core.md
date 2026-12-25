@@ -19,13 +19,13 @@ Read for every task: the `must` rules of the principles (except repo setup, see 
 - PRIN-02 must: Leave out filler and do not write around a point; say it directly.
   Good: `The cache is cleared on restart.`
   Bad: `It is worth noting that the cache will generally be cleared whenever a restart occurs.`
-- PRIN-04 must: Be precise: give exact values, units, versions, identifiers and paths instead of vague words.
+- PRIN-04 must: Be precise: give exact values, units, versions, identifiers and paths instead of vague words; exercise and discussion prompts on lecture slides may stay vague (LECT-06).
   Good: `timeout: 90 s, three missed pulses`.
   Bad: `a short timeout`.
-- PRIN-05 must: Do not include text that adds no information: restating a heading, the code, the diff or the previous sentence; API docs of exported or public functions are excepted (GO-18, PY-13).
+- PRIN-05 must: Do not include text that adds no information: restating a heading, the code, the diff or the previous sentence; API docs of exported or public functions are excepted (GO-18, PY-13); lecture slides may repeat (PRIN-51).
   Good: a command block without a paragraph that repeats the command in words.
   Bad: `This section describes the installation.` under `## Installation`.
-- PRIN-51 must: End at the last substantive point; add no closing summary, conclusion or takeaway.
+- PRIN-51 must: End at the last substantive point; add no closing summary, conclusion or takeaway; lecture slides may recap and repeat.
   Good: a how-to that ends after its last step.
   Bad: a `Conclusion` section that repeats the steps.
 - PRIN-54 must: Keep drafting history, process notes and local temporary paths out of shared documents; changelogs, migration sections and decision logs may keep history and rejected options.
@@ -52,7 +52,7 @@ Read for every task: the `must` rules of the principles (except repo setup, see 
 - PRIN-10 must: Write impersonal, present-tense, declarative prose; address the reader as "you" only in direct instructions; no marketing wording (superlatives and hype adjectives such as "powerful", "seamless"); a factual feature list is fine.
   Good: `The stack is deployed via pulumi up.`
   Bad: `You will love how seamlessly the powerful stack deploys.`
-- PRIN-11 must: Do not use em dashes; use a colon, comma, semicolon or parentheses; use `->` only in commands.
+- PRIN-11 must: Do not use em dashes; use a colon, comma, semicolon or parentheses; use `->` only in commands and on lecture slides; an en dash may separate the parts of a lecture slide subheader.
   Good: `v6-only features are unavailable; their calls fail.`
   Bad: the same sentence with an em dash between the clauses.
 - PRIN-12 must: Do not use emoji in code, comments, docs, headings, commit subjects, PR titles, PR and issue replies or script output, status symbols such as check marks, crosses, warning signs and colored circles included; Markdown task boxes `- [x]` are not symbols; only chat app messages, not email, PR or issue text, may rarely carry a smiley or shrug; generated content such as an all-contributors table is exempt.

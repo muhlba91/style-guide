@@ -43,6 +43,7 @@ ARTIFACTS = (
     ("PR, issue", ("writing-pr-issue",)),
     ("Email", ("writing-email",)),
     ("Chat message", ("writing-chat",)),
+    ("Lecture slides", ("writing-lecture-slides", "languages-typst")),
     ("Agent files, AGENTS.md, CHANGELOG, llms.txt", ("writing-prose",)),
     ("Test code (add the language digest)", ("principles-tests",)),
     ("New repo, CI, tooling setup (with the new-repository file checklist)", ("repo-setup",)),

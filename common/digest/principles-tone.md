@@ -13,7 +13,7 @@ Full rules, evidence and examples: `common/principles/tone.md`.
 - PRIN-10 must: Write impersonal, present-tense, declarative prose; address the reader as "you" only in direct instructions; no marketing wording (superlatives and hype adjectives such as "powerful", "seamless"); a factual feature list is fine.
   Good: `The stack is deployed via pulumi up.`
   Bad: `You will love how seamlessly the powerful stack deploys.`
-- PRIN-11 must: Do not use em dashes; use a colon, comma, semicolon or parentheses; use `->` only in commands.
+- PRIN-11 must: Do not use em dashes; use a colon, comma, semicolon or parentheses; use `->` only in commands and on lecture slides; an en dash may separate the parts of a lecture slide subheader.
   Good: `v6-only features are unavailable; their calls fail.`
   Bad: the same sentence with an em dash between the clauses.
 - PRIN-12 must: Do not use emoji in code, comments, docs, headings, commit subjects, PR titles, PR and issue replies or script output, status symbols such as check marks, crosses, warning signs and colored circles included; Markdown task boxes `- [x]` are not symbols; only chat app messages, not email, PR or issue text, may rarely carry a smiley or shrug; generated content such as an all-contributors table is exempt.

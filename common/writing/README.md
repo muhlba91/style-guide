@@ -12,6 +12,7 @@ Rules for text, as opposed to code. General principles (concision, tone, no em d
 | [`pr-issue.md`](pr-issue.md) | PR-01 to 16, PR-18 | pull requests, issues, replies |
 | [`email.md`](email.md) | MAIL-01 to 06 | email, abstract and `lean` only |
 | [`chat.md`](chat.md) | CHAT-01 to 03 | direct and group chat messages |
+| [`lecture-slides.md`](lecture-slides.md) | LECT-01 to 15 | slides of lectures, studied from afterwards |
 
 The README rules are in `repo-readme.md` because `readme.md` and `README.md` collide on case-insensitive file systems.
 

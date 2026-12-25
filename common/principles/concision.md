@@ -28,18 +28,18 @@
 
 ## PRIN-04 · must · common · stated
 
-- Rule: Be precise: give exact values, units, versions, identifiers and paths instead of vague words.
+- Rule: Be precise: give exact values, units, versions, identifiers and paths instead of vague words; exercise and discussion prompts on lecture slides may stay vague (LECT-06).
 - Good: `timeout: 90 s, three missed pulses`.
 - Bad: `a short timeout`.
-- Source: stated 2026-11-18, precision. Evidence: CV edit replaced vague bullets with scope and numbers (human, 2026); config docs carry units ("in s", "in %").
+- Source: stated 2026-11-18, precision. Evidence: CV edit replaced vague bullets with scope and numbers (human, 2026); config docs carry units ("in s", "in %"). Lecture slide exception: stated 2026-12-25.
 - Check: judgment
 
 ## PRIN-05 · must · common · stated
 
-- Rule: Do not include text that adds no information: restating a heading, the code, the diff or the previous sentence; API docs of exported or public functions are excepted (GO-18, PY-13).
+- Rule: Do not include text that adds no information: restating a heading, the code, the diff or the previous sentence; API docs of exported or public functions are excepted (GO-18, PY-13); lecture slides may repeat (PRIN-51).
 - Good: a command block without a paragraph that repeats the command in words.
 - Bad: `This section describes the installation.` under `## Installation`.
-- Source: stated 2026-11-18, text that adds no information. Evidence: PR bodies of 11 of 20 PRs are empty, human commits have no body in 98.6% of cases.
+- Source: stated 2026-11-18, text that adds no information. Evidence: PR bodies of 11 of 20 PRs are empty, human commits have no body in 98.6% of cases. Lecture slide exception: stated 2026-12-25.
 - Check: judgment
 
 ## PRIN-06 · prefer · common · observed
@@ -61,10 +61,10 @@
 
 ## PRIN-51 · must · common · stated
 
-- Rule: End at the last substantive point; add no closing summary, conclusion or takeaway.
+- Rule: End at the last substantive point; add no closing summary, conclusion or takeaway; lecture slides may recap and repeat.
 - Good: a how-to that ends after its last step.
 - Bad: a `Conclusion` section that repeats the steps.
-- Source: stated 2026-12-13, closing summaries.
+- Source: stated 2026-12-13, closing summaries. Lecture slide exception: stated 2026-12-25.
 - Check: judgment
 
 ## PRIN-54 · must · common · stated

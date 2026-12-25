@@ -6,7 +6,7 @@ The owner's coding, documentation and writing style as rules with evidence, plus
 
 - `common/principles/`: rules that hold across languages and artifacts.
 - `common/languages/`: deltas per language or file type. A rule that holds in several languages lives once in the principles.
-- `common/writing/`: README, runbook, ADR, prose, commit, PR and issue text, email, chat.
+- `common/writing/`: README, runbook, ADR, prose, commit, PR and issue text, email, chat, slides.
 - `common/evidence/`: method, weighting and provenance. No rule depends on reading the source repos.
 - `common/digest/`: generated lean views of the rules for `style-write` and `style-review` (`make digest`). Edit the rule files, never the digests.
 - `common/skills/`: `style-write`, `style-review`, `style-update`, `style-audit`. `.agents/skills/` and `.claude/skills` link to them (`make skills`).
