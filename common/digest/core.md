@@ -73,6 +73,9 @@ Read for every task: the `must` rules of the principles (except repo setup, see 
 - PRIN-50 must: Pin the linters in `mise.toml` so one `mise install` provides them, except yamllint, which comes from a local install and is never listed in `mise.toml` (YAML-04).
   Good: `shellcheck = "0.11.0"` and `actionlint = "1.7.12"` in `[tools]` of `mise.toml`.
   Bad: shellcheck installed by hand or through the system package manager; `yamllint` in `mise.toml`.
+- PRIN-58 must: When adding a dependency, tool, action or image, look up its latest release and pin that one.
+  Good: a new action is pinned to the release published last week.
+  Bad: a version copied from an older repo.
 - COMMIT-17 must: Add no attribution to commits or PR text: no `Co-Authored-By` trailer for agents and no "Generated with" line. Add no `Signed-off-by` either (PR-18 covers PR text).
   Good: `fix: handle empty response` and nothing after the subject.
   Bad: a trailing `Co-Authored-By:` line naming an agent, or `Signed-off-by:`.

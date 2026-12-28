@@ -15,6 +15,9 @@ Read when creating a repo or changing CI and tooling. Full rules: `common/princi
   Bad: report done right after the last edit, with no separate review.
 - PRIN-49 must: Gate commits with pre-commit hooks and repeat the gates in CI. [tool:pre-commit]
   Good: conform at `commit-msg`, whitespace and EOF fixers, secret detection, linters.
+- PRIN-59 must: Build a container image on an unmodified official upstream image, distroless where offered, else the smallest official one such as Alpine, add only the application and maintain no custom base image.
+  Good: `FROM` a distroless image, then copy the binary.
+  Bad: an own base image with extra tools, shared by several repos.
 
 Default files of a new repository (a starting point, not a rule: add what the repo type or language needs, leave out what does not apply, and note nothing when a file is left out):
 

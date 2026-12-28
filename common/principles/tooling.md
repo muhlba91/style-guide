@@ -60,3 +60,21 @@
 - Bad: shellcheck installed by hand or through the system package manager; `yamllint` in `mise.toml`.
 - Source: stated 2026-11-15, ruff, markdownlint, shellcheck and yamllint pinned in mise; stated 2026-11-23, yamllint removed from mise (its mise build breaks repos on Python 3.15) and used from a local install; stated 2026-12-04, rumdl replaces markdownlint in mise. Evidence: the mise sweep of 2026-10-25 (21 of 29 commits trailered at 0.75, the rest 0.5); ruff, markdownlint (history, replaced by rumdl) and shellcheck appeared in mise configs; actionlint is new (stated).
 - Check: judgment
+
+## PRIN-58 · must · common · stated
+
+- Rule: When adding a dependency, tool, action or image, look up its latest release and pin that one.
+- Why: An outdated pin causes an update PR at once.
+- Good: a new action is pinned to the release published last week.
+- Bad: a version copied from an older repo.
+- Source: stated 2026-12-18, versions of new dependencies.
+- Check: judgment
+
+## PRIN-59 · must · common · stated
+
+- Rule: Build a container image on an unmodified official upstream image, distroless where offered, else the smallest official one such as Alpine, add only the application and maintain no custom base image.
+- Why: A custom base image needs its own updates and scans.
+- Good: `FROM` a distroless image, then copy the binary.
+- Bad: an own base image with extra tools, shared by several repos.
+- Source: stated 2026-12-18, container base images.
+- Check: judgment

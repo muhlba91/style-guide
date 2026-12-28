@@ -108,10 +108,10 @@ Deltas for documentation text. Evidence: 20 READMEs, docs commits, onyx-client, 
 
 ## DOC-17 · prefer · common · observed
 
-- Rule: Use GitHub alert blockquotes (`[!IMPORTANT]`, `[!WARNING]`, `[!NOTE]`, `[!CAUTION]`) only for caveats that can break things, one per caveat: the first line gives the consequence, the next the remedy.
+- Rule: Use GitHub alert blockquotes (`[!IMPORTANT]`, `[!WARNING]`, `[!NOTE]`, `[!CAUTION]`) only for caveats that can break things, one per caveat: the first line gives the consequence, the next the remedy; a box another rule requires is allowed too.
 - Good: `> [!WARNING]` then `> Deleting the volume loses all data.` then `> Back it up first.`
 - Bad: a `[!NOTE]` that only restates a feature.
-- Source: adguard (2023), onyx-homeassistant-integration (2023-12), docker_helm, vault (6 alerts, 2026), shared-library.
+- Source: adguard (2023), onyx-homeassistant-integration (2023-12), docker_helm, vault (6 alerts, 2026), shared-library; stated 2026-12-28, boxes required by another rule.
 - Check: judgment
 
 ## DOC-18 · must · common · stated

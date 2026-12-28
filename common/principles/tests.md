@@ -14,8 +14,8 @@
 - Source: stated 2026-11-18, tests beyond libraries. Observed details: three Python repos fail below 95% since 2023 (`fail_under = 95`); Go shared-library reports coverage to coveralls without blocking. Evidence: Go repos read, 2023-2026.
 - Check: judgment (pytest-cov `fail_under` enforces it in Python; Go `make coverage` has no threshold)
 
-## PRIN-38 · lean · common · observed
+## PRIN-38 · prefer · common · stated
 
 - Rule: Use real, anonymized captured data as fixtures, and keep time-dependent tests independent of the system clock.
-- Source: onyx-client `d9a4e5e` (2023, human); flaky-test fix in 2026 [ai].
+- Source: onyx-client `d9a4e5e` (2023, human); flaky-test fix in 2026 [ai]; stated 2026-12-28, raised after a test failed by its date.
 - Check: judgment

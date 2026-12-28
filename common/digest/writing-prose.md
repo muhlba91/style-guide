@@ -29,7 +29,7 @@ Full rules, evidence and examples: `common/writing/prose.md`.
 - DOC-14 prefer: Document a breaking release with a version-mapping row, a "Migration from A to B" section and a `BREAKING CHANGE:` commit footer.
 - DOC-15 prefer: Write agent instructions as short imperative fragments with numeric limits; put one rule per bullet and add a rationale only when the exception matters.
 - DOC-16 lean: State agent boundaries as a closed list: what the agent may do, what needs a one-off approval, what stays with the owner.
-- DOC-17 prefer: Use GitHub alert blockquotes (`[!IMPORTANT]`, `[!WARNING]`, `[!NOTE]`, `[!CAUTION]`) only for caveats that can break things, one per caveat: the first line gives the consequence, the next the remedy.
+- DOC-17 prefer: Use GitHub alert blockquotes (`[!IMPORTANT]`, `[!WARNING]`, `[!NOTE]`, `[!CAUTION]`) only for caveats that can break things, one per caveat: the first line gives the consequence, the next the remedy; a box another rule requires is allowed too.
 - DOC-18 must: Put everything the reader is meant to copy (commands to run, prompts, instructions to paste into a config, snippets) in a fenced code block with a language tag (`bash`, `text`, `yaml`), written so it works as pasted; a command or file only named in running text stays inline code, as in README-05's Development opener.
   Good: "Add this to `~/.claude/CLAUDE.md`:" followed by a fenced `text` block with the instruction.
   Bad: an instruction to paste written inside a sentence in quotes.

@@ -27,3 +27,6 @@ Full rules, evidence and examples: `common/writing/repo-readme.md`.
 - README-09 prefer: In IaC READMEs, open a Configuration section that holds secrets with a bold-italic `***Attention:***` line pointing to the tool's secret encryption; library READMEs may use plain `**Attention**:`.
 - README-10 prefer: Library and client READMEs replace README-01's middle with Installation, Configuration (a table with Option and Description), Usage and Development, in that order; a library without options has no Configuration section; README-07's no-table rule does not apply to them.
 - README-11 prefer: Add Contributors and Supporting sections (including generated all-contributors blocks and support text) only to published open-source projects, never to private repos.
+- README-12 must: In a repo whose content is fully AI-generated, say so in an info box near the top of the README, and add no separate AI information section.
+  Good: `> [!NOTE]` with `This project is fully AI-generated.` below the intro.
+  Bad: a section about AI use at the end of the README.

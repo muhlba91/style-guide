@@ -24,3 +24,9 @@ Full rules, evidence and examples: `common/principles/tooling.md`.
 - PRIN-50 must: Pin the linters in `mise.toml` so one `mise install` provides them, except yamllint, which comes from a local install and is never listed in `mise.toml` (YAML-04).
   Good: `shellcheck = "0.11.0"` and `actionlint = "1.7.12"` in `[tools]` of `mise.toml`.
   Bad: shellcheck installed by hand or through the system package manager; `yamllint` in `mise.toml`.
+- PRIN-58 must: When adding a dependency, tool, action or image, look up its latest release and pin that one.
+  Good: a new action is pinned to the release published last week.
+  Bad: a version copied from an older repo.
+- PRIN-59 must: Build a container image on an unmodified official upstream image, distroless where offered, else the smallest official one such as Alpine, add only the application and maintain no custom base image.
+  Good: `FROM` a distroless image, then copy the binary.
+  Bad: an own base image with extra tools, shared by several repos.

@@ -11,3 +11,4 @@ Full rules, evidence and examples: `common/principles/change-hygiene.md`.
   Bad: report done right after the last edit, with no separate review.
 - PRIN-49 must: Gate commits with pre-commit hooks and repeat the gates in CI. [tool:pre-commit]
   Good: conform at `commit-msg`, whitespace and EOF fixers, secret detection, linters.
+- PRIN-60 prefer: Require the full checks only on the last commit of a pull request; earlier commits that pass too are welcome.

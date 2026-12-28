@@ -2,6 +2,17 @@
 
 One line per change to the guide: date, what changed, with the rule ID where a rule changed. Written by `style-update`. Retired IDs are in `common/retired.txt`.
 
+## 2026-12-28
+
+All stated.
+
+- README-12 (new): info box for fully AI-generated repos.
+- PRIN-58, PRIN-59 (new): latest release for new dependencies, unmodified upstream base images.
+- PRIN-60 (new): full checks on the last commit of a pull request.
+- PRIN-38: raised from `lean` to `prefer`.
+- DOC-17: a box another rule requires is allowed.
+- Digests: PRIN-59 is in the repo setup and Dockerfile digests; the `core.md` budget is 2700 tokens.
+
 ## 2026-12-25
 
 All stated.

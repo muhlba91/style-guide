@@ -84,3 +84,12 @@ Evidence: 14 service, IaC and config READMEs sharing one skeleton since 2023 (gi
 - Why: present in onyx, adguard, watermeter and docker_helm, absent in private repos.
 - Source: stated 2026-11-18, Contributors and Supporting sections. Evidence: 4 public repos; the private repos checked show none, which is absence, not a rule.
 - Check: judgment
+
+## README-12 · must · common · stated
+
+- Rule: In a repo whose content is fully AI-generated, say so in an info box near the top of the README, and add no separate AI information section.
+- Why: A reader has to know it before relying on the content.
+- Good: `> [!NOTE]` with `This project is fully AI-generated.` below the intro.
+- Bad: a section about AI use at the end of the README.
+- Source: stated 2026-12-18, AI information box.
+- Check: judgment

@@ -7,3 +7,6 @@ Full rules, evidence and examples: `common/languages/config-other.md`.
 - CONF-01 lean: Pin Dockerfile base images by tag and digest, set the full `org.opencontainers.image.*` label set with one `LABEL` per line, and run hadolint with a `.hadolint.yml` whose ignores carry a reason. [tool:hadolint]
 - CONF-02 lean: Keep DNS zones one file per zone in octoDNS format with a `# <Service>: <what>` comment above each service block.
 - CONF-03 lean: Split Home Assistant configuration by domain directory (`automation/<room>/<name>.yaml`, `packages/`) with `common/` and `sites/<site>/`; use `alias: "Room: Purpose"` and blueprints for repeated logic.
+- PRIN-59 must: Build a container image on an unmodified official upstream image, distroless where offered, else the smallest official one such as Alpine, add only the application and maintain no custom base image.
+  Good: `FROM` a distroless image, then copy the binary.
+  Bad: an own base image with extra tools, shared by several repos.

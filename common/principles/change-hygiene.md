@@ -30,3 +30,12 @@
 - Good: conform at `commit-msg`, whitespace and EOF fixers, secret detection, linters.
 - Source: `.pre-commit-config.yaml` and `.conform.yaml` in 37 configs; the hook set varies beyond the core.
 - Check: tool:pre-commit
+
+## PRIN-60 · prefer · common · stated
+
+- Rule: Require the full checks only on the last commit of a pull request; earlier commits that pass too are welcome.
+- Why: Checking every commit costs time, at the price of a harder bisect after a rebase merge.
+- Good: `make check` on the head of the branch before the pull request.
+- Bad: rewriting an earlier commit only to make its checks pass.
+- Source: stated 2026-12-27, checks per pull request.
+- Check: judgment

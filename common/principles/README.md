@@ -29,8 +29,8 @@ Cross-language rules. A rule that holds in several languages lives here once. La
 | [`structure.md`](structure.md) | PRIN-24 to 28 | entry points, config, secrets, flow |
 | [`errors-logging.md`](errors-logging.md) | PRIN-29 to 34 | errors and logs |
 | [`tests.md`](tests.md) | PRIN-35, PRIN-37 to 38 | tests |
-| [`tooling.md`](tooling.md) | PRIN-39 to 45, PRIN-50 | pinning, linting, tasks |
-| [`change-hygiene.md`](change-hygiene.md) | PRIN-46 to 49 | commits, docs in sync, audits |
+| [`tooling.md`](tooling.md) | PRIN-39 to 45, PRIN-50, PRIN-58 to 59 | pinning, base images, linting, tasks |
+| [`change-hygiene.md`](change-hygiene.md) | PRIN-46 to 49, PRIN-60 | commits, docs in sync, audits |
 
 Language deltas: [`../languages/`](../languages/). Writing: [`../writing/README.md`](../writing/README.md). Evidence: [`../evidence/README.md`](../evidence/README.md).
 
